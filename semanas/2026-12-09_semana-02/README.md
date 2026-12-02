@@ -6,7 +6,7 @@ Plano do Instagram (por que cada tema, fontes das afirmações): [PLANO-INSTAGRA
 
 ## qua 09/12 12:00 · Instagram · IG1 Quiz: ENEM 2023, ferro e anemia
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b107cf506e10dd98ff75b9c`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/01.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/02.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/03.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/04.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/05.png" width="120">
 
@@ -24,7 +24,7 @@ Treine com 6.786 questões oficiais em calourando.com.br (o link também está n
 
 ## qua 09/12 19:00 · Facebook · F4 Quiz em família
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b107d3847f2388f264195cc`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/01.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/02.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/03.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/04.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/05.png" width="120">
 
@@ -60,7 +60,7 @@ https://calourando.com.br/seja-parceiro
 
 ## qui 10/12 12:00 · Instagram · IG2 Mito ou verdade: TRI, chute e redação
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b107d39163497a811d89d7e`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/01.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/02.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/03.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/04.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/05.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/06.png" width="120">
 
@@ -78,7 +78,7 @@ Faça um simulado com nota estimada pela TRI em calourando.com.br (o link també
 
 ## sex 11/12 12:00 · Instagram · IG3 Rotina de 30 minutos
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b107d3a163497a811d89e00`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/01.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/02.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/03.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/04.png" width="120">
 
@@ -96,7 +96,7 @@ Comece grátis em calourando.com.br (o link também está na bio).
 
 ## sex 11/12 19:00 · Facebook · F5 Rotina de 30 minutos
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b107d3a47e8bd84c2727dd8`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/01.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/02.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/03.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/04.png" width="120">
 
@@ -114,7 +114,7 @@ https://calourando.com.br
 
 ## sáb 12/12 12:00 · Instagram · IG4 Nota de corte do Sisu muda todo dia
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b107d3a163497a811d89e4e`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-4-nota-de-corte/01.png" width="120">
 
@@ -132,7 +132,7 @@ No Calourando tem calculadora do Sisu com as notas de corte reais: calourando.co
 
 ## dom 13/12 12:00 · Instagram · IG5 Redação: as 5 competências
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b107d3b47e8bd84c2727ebc`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/01.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/02.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/03.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/04.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/05.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/06.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/07.png" width="120">
 
@@ -150,7 +150,7 @@ Nos planos Revisão e Gabarito do Calourando, a correção por IA avalia cada co
 
 ## dom 13/12 19:00 · Facebook · F6 Nota de corte do Sisu
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b107d3b06e10dd98ff77bad`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-4-nota-de-corte/01.png" width="120">
 
@@ -168,7 +168,7 @@ https://calourando.com.br
 
 ## seg 14/12 12:00 · Instagram · IG6 5 palavras do enunciado
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b107d3c47f2388f26419708`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-6-palavras-do-enunciado/01.png" width="120">
 
@@ -208,7 +208,7 @@ https://calourando.com.br
 
 ## ter 15/12 12:00 · Instagram · IG7 Tudo o que vem dentro do app
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b107d3c47f2388f26419741`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/01.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/02.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/03.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/04.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/05.png" width="120">
 

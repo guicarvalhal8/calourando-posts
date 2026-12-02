@@ -4,7 +4,7 @@ Gerado por `scripts/calendario.py` a partir dos `semana.json`. Não edite à mã
 
 Status: **pronto** = Pronto, fora do Buffer · **rascunho** = Rascunho no Buffer · **agendado** = Agendado no Buffer · **publicado** = Publicado · **bloqueado** = Bloqueado
 
-Resumo: 10 agendado, 4 bloqueado, 10 pronto.
+Resumo: 10 agendado, 4 bloqueado, 10 rascunho.
 
 ## Semana 01 · 02/12 a 08/12
 
@@ -31,15 +31,15 @@ Pasta: [`semanas/2026-12-09_semana-02`](semanas/2026-12-09_semana-02/README.md)
 
 | Data | Hora | Rede | Post | Status | Texto |
 |---|---|---|---|---|---|
-| qua 09/12 | 12:00 | Instagram | IG1 · Quiz: ENEM 2023, ferro e anemia | pronto | [abrir](semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/legenda.txt) |
-| qua 09/12 | 19:00 | Facebook | F4 · Quiz em família | pronto | [abrir](semanas/2026-12-09_semana-02/facebook/F4-quiz-em-familia.txt) |
+| qua 09/12 | 12:00 | Instagram | IG1 · Quiz: ENEM 2023, ferro e anemia | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/legenda.txt) |
+| qua 09/12 | 19:00 | Facebook | F4 · Quiz em família | rascunho | [abrir](semanas/2026-12-09_semana-02/facebook/F4-quiz-em-familia.txt) |
 | qui 10/12 | 08:30 | LinkedIn | L3 · Professores parceiros | bloqueado | [abrir](semanas/2026-12-09_semana-02/linkedin/L3-professores-parceiros.txt) |
-| qui 10/12 | 12:00 | Instagram | IG2 · Mito ou verdade: TRI, chute e redação | pronto | [abrir](semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/legenda.txt) |
-| sex 11/12 | 12:00 | Instagram | IG3 · Rotina de 30 minutos | pronto | [abrir](semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/legenda.txt) |
-| sex 11/12 | 19:00 | Facebook | F5 · Rotina de 30 minutos | pronto | [abrir](semanas/2026-12-09_semana-02/facebook/F5-rotina-30-minutos.txt) |
-| sáb 12/12 | 12:00 | Instagram | IG4 · Nota de corte do Sisu muda todo dia | pronto | [abrir](semanas/2026-12-09_semana-02/instagram/dia-4-nota-de-corte/legenda.txt) |
-| dom 13/12 | 12:00 | Instagram | IG5 · Redação: as 5 competências | pronto | [abrir](semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/legenda.txt) |
-| dom 13/12 | 19:00 | Facebook | F6 · Nota de corte do Sisu | pronto | [abrir](semanas/2026-12-09_semana-02/facebook/F6-nota-de-corte-sisu.txt) |
-| seg 14/12 | 12:00 | Instagram | IG6 · 5 palavras do enunciado | pronto | [abrir](semanas/2026-12-09_semana-02/instagram/dia-6-palavras-do-enunciado/legenda.txt) |
+| qui 10/12 | 12:00 | Instagram | IG2 · Mito ou verdade: TRI, chute e redação | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/legenda.txt) |
+| sex 11/12 | 12:00 | Instagram | IG3 · Rotina de 30 minutos | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/legenda.txt) |
+| sex 11/12 | 19:00 | Facebook | F5 · Rotina de 30 minutos | rascunho | [abrir](semanas/2026-12-09_semana-02/facebook/F5-rotina-30-minutos.txt) |
+| sáb 12/12 | 12:00 | Instagram | IG4 · Nota de corte do Sisu muda todo dia | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-4-nota-de-corte/legenda.txt) |
+| dom 13/12 | 12:00 | Instagram | IG5 · Redação: as 5 competências | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/legenda.txt) |
+| dom 13/12 | 19:00 | Facebook | F6 · Nota de corte do Sisu | rascunho | [abrir](semanas/2026-12-09_semana-02/facebook/F6-nota-de-corte-sisu.txt) |
+| seg 14/12 | 12:00 | Instagram | IG6 · 5 palavras do enunciado | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-6-palavras-do-enunciado/legenda.txt) |
 | ter 15/12 | 08:30 | LinkedIn | L4 · Bastidor: como a revisão escolhe o dia | bloqueado | [abrir](semanas/2026-12-09_semana-02/linkedin/L4-bastidor-revisao.txt) |
-| ter 15/12 | 12:00 | Instagram | IG7 · Tudo o que vem dentro do app | pronto | [abrir](semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/legenda.txt) |
+| ter 15/12 | 12:00 | Instagram | IG7 · Tudo o que vem dentro do app | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/legenda.txt) |
