@@ -1,0 +1,7 @@
+Fundo escuro com o texto "4 jeitos de errar uma questão do ENEM. Só um é não saber o conteúdo." e as quatro ilhas coloridas do Calourando.
+Texto: "Quem só confere o gabarito trata todo erro igual", explicando que o erro de leitura, de conta ou de tempo continua.
+Causa 1, "Não sabia", em lilás: o conteúdo era novo; o treino é revisar o conteúdo antes de tentar de novo.
+Causa 2, "Interpretei mal", em azul: o enunciado foi entendido errado; o treino é sublinhar o comando numa questão parecida.
+Causa 3, "Errei a conta", em amarelo: o raciocínio estava certo; o treino é uma série curta do mesmo cálculo.
+Causa 4, "Faltou tempo", em verde: o tempo acabou; o treino é com cronômetro.
+Fechamento: "Antes do gabarito, pergunte: por que eu errei?", o logo do Calourando e o endereço calourando.com.br.

@@ -1,0 +1,182 @@
+{
+  "semana": 2,
+  "inicio": "2026-12-09",
+  "fim": "2026-12-15",
+  "posts": [
+    {
+      "id": "IG1",
+      "rede": "instagram",
+      "data": "2026-12-09T12:00:00-03:00",
+      "titulo": "Quiz: ENEM 2023, ferro e anemia",
+      "texto": "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/01.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/02.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/03.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/04.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/05.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG2",
+      "rede": "instagram",
+      "data": "2026-12-10T12:00:00-03:00",
+      "titulo": "Mito ou verdade: TRI, chute e redação",
+      "texto": "semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/01.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/02.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/03.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/04.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/05.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/06.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG3",
+      "rede": "instagram",
+      "data": "2026-12-11T12:00:00-03:00",
+      "titulo": "Rotina de 30 minutos",
+      "texto": "semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/01.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/02.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/03.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/04.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG4",
+      "rede": "instagram",
+      "data": "2026-12-12T12:00:00-03:00",
+      "titulo": "Nota de corte do Sisu muda todo dia",
+      "texto": "semanas/2026-12-09_semana-02/instagram/dia-4-nota-de-corte/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-4-nota-de-corte/01.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG5",
+      "rede": "instagram",
+      "data": "2026-12-13T12:00:00-03:00",
+      "titulo": "Redação: as 5 competências",
+      "texto": "semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/01.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/02.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/03.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/04.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/05.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/06.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/07.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG6",
+      "rede": "instagram",
+      "data": "2026-12-14T12:00:00-03:00",
+      "titulo": "5 palavras do enunciado",
+      "texto": "semanas/2026-12-09_semana-02/instagram/dia-6-palavras-do-enunciado/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-6-palavras-do-enunciado/01.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG7",
+      "rede": "instagram",
+      "data": "2026-12-15T12:00:00-03:00",
+      "titulo": "Tudo o que vem dentro do app",
+      "texto": "semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/01.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/02.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/03.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/04.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/05.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "F4",
+      "rede": "facebook",
+      "data": "2026-12-09T19:00:00-03:00",
+      "titulo": "Quiz em família",
+      "texto": "semanas/2026-12-09_semana-02/facebook/F4-quiz-em-familia.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/01.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/02.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/03.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/04.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/05.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "F5",
+      "rede": "facebook",
+      "data": "2026-12-11T19:00:00-03:00",
+      "titulo": "Rotina de 30 minutos",
+      "texto": "semanas/2026-12-09_semana-02/facebook/F5-rotina-30-minutos.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/01.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/02.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/03.png",
+        "semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/04.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "F6",
+      "rede": "facebook",
+      "data": "2026-12-13T19:00:00-03:00",
+      "titulo": "Nota de corte do Sisu",
+      "texto": "semanas/2026-12-09_semana-02/facebook/F6-nota-de-corte-sisu.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-4-nota-de-corte/01.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "L3",
+      "rede": "linkedin",
+      "data": "2026-12-10T08:30:00-03:00",
+      "titulo": "Professores parceiros",
+      "texto": "semanas/2026-12-09_semana-02/linkedin/L3-professores-parceiros.txt",
+      "imagens": [
+        "semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/01.png"
+      ],
+      "status": "bloqueado",
+      "buffer_id": null,
+      "obs": "Página de empresa do LinkedIn ainda não existe (verificação pede passaporte). Remarcar quando a página sair."
+    },
+    {
+      "id": "L4",
+      "rede": "linkedin",
+      "data": "2026-12-15T08:30:00-03:00",
+      "titulo": "Bastidor: como a revisão escolhe o dia",
+      "texto": "semanas/2026-12-09_semana-02/linkedin/L4-bastidor-revisao.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-7-volta-amanha/01.png"
+      ],
+      "status": "bloqueado",
+      "buffer_id": null,
+      "obs": "Página de empresa do LinkedIn ainda não existe (verificação pede passaporte). Remarcar quando a página sair."
+    }
+  ]
+}

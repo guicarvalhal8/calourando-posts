@@ -1,0 +1,11 @@
+O Calourando está no ar.
+
+É um app para estudar para o ENEM no celular, feito para quem estuda sozinho e sem dinheiro para cursinho. A ideia central é simples: quando o aluno erra, ele marca por quê (não sabia, interpretou mal, errou a conta ou faltou tempo), e a revisão muda conforme a causa.
+
+Hoje são 6.786 questões oficiais de 37 provas do ENEM, de 2009 a 2025, todas com comentário. O plano grátis tem 15 questões novas por dia e revisão sem limite, sem cartão.
+
+Se você é professor ou trabalha com educação: qual erro você mais vê os seus alunos repetirem? Quero ler nos comentários.
+
+https://calourando.com.br
+
+#educação #enem #edtech

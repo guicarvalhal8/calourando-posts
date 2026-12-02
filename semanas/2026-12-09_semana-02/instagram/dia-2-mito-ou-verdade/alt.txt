@@ -1,0 +1,6 @@
+Fundo escuro com "Mito ou verdade?" e, abaixo, 4 coisas que muita gente acha sobre a nota do ENEM.
+Item 1, selo MITO: "Deixar em branco é melhor do que chutar." Errar não desconta ponto; em branco é zero na certa.
+Item 2, selo MITO: "Quem acerta o mesmo número de questões tira a mesma nota." Na TRI conta quais questões você acertou.
+Item 3, selo MITO: "Acertar as difíceis e errar as fáceis ajuda a nota." A TRI confere a coerência e esse padrão parece chute.
+Item 4, selo VERDADE: "A redação vale até 1.000 pontos." São 5 competências de 0 a 200.
+Fechamento: "Qual você achava que era verdade?" Comente o número; simulados do Calourando com nota estimada pela TRI; botão com calourando.com.br.

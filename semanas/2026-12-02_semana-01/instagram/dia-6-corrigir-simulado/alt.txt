@@ -1,0 +1,6 @@
+Fundo escuro: terminou o simulado? a parte que mais ensina começa agora.
+Passo 1 em lilás: separe os erros.
+Passo 2 em azul: marque a causa de cada erro.
+Passo 3 em amarelo: conte as causas.
+Passo 4 em verde: monte a semana a partir dela.
+"Salve para o próximo simulado." com o endereço do site.

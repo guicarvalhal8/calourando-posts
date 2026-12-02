@@ -1,0 +1,1 @@
+Fundo azul com o texto "A nota de corte do Sisu muda todo dia." e, abaixo, a explicação: é a menor nota entre quem está dentro das vagas, muda a cada dia de inscrição, e vale a do último dia.

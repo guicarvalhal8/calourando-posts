@@ -1,0 +1,192 @@
+{
+  "semana": 1,
+  "inicio": "2026-12-02",
+  "fim": "2026-12-08",
+  "posts": [
+    {
+      "id": "IG1",
+      "rede": "instagram",
+      "data": "2026-12-02T14:25:00-03:00",
+      "titulo": "Prazer, Calourando (fixado)",
+      "texto": "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/01.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/02.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/03.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/04.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/05.png"
+      ],
+      "status": "agendado",
+      "buffer_id": "6b0f7cfcf77e1a4f4aa096b9",
+      "obs": "Saiu do horário de 12h para 14h25 (o das 12h já tinha passado)."
+    },
+    {
+      "id": "IG2",
+      "rede": "instagram",
+      "data": "2026-12-03T12:00:00-03:00",
+      "titulo": "Como funciona, em 3 passos (fixado)",
+      "texto": "semanas/2026-12-02_semana-01/instagram/dia-2-como-funciona/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-2-como-funciona/01.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-2-como-funciona/02.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-2-como-funciona/03.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-2-como-funciona/04.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-2-como-funciona/05.png"
+      ],
+      "status": "agendado",
+      "buffer_id": "6b0f7d22a547c92df831af7e"
+    },
+    {
+      "id": "IG3",
+      "rede": "instagram",
+      "data": "2026-12-04T12:00:00-03:00",
+      "titulo": "Comece grátis hoje (fixado)",
+      "texto": "semanas/2026-12-02_semana-01/instagram/dia-3-comece-gratis/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-3-comece-gratis/01.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-3-comece-gratis/02.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-3-comece-gratis/03.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-3-comece-gratis/04.png"
+      ],
+      "status": "agendado",
+      "buffer_id": "6b0f7d23a547c92df831afeb"
+    },
+    {
+      "id": "IG4",
+      "rede": "instagram",
+      "data": "2026-12-05T12:00:00-03:00",
+      "titulo": "4 jeitos de errar uma questão",
+      "texto": "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/01.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/02.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/03.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/04.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/05.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/06.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/07.png"
+      ],
+      "status": "agendado",
+      "buffer_id": "6b0f7d24f77e1a4f4aa0a482"
+    },
+    {
+      "id": "IG5",
+      "rede": "instagram",
+      "data": "2026-12-06T12:00:00-03:00",
+      "titulo": "Pular um dia não apaga a semana",
+      "texto": "semanas/2026-12-02_semana-01/instagram/dia-5-folga-sem-culpa/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-5-folga-sem-culpa/01.png"
+      ],
+      "status": "agendado",
+      "buffer_id": "6b0f7d25667b9591ecffb811"
+    },
+    {
+      "id": "IG6",
+      "rede": "instagram",
+      "data": "2026-12-07T12:00:00-03:00",
+      "titulo": "Terminou o simulado? Corrija assim",
+      "texto": "semanas/2026-12-02_semana-01/instagram/dia-6-corrigir-simulado/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-6-corrigir-simulado/01.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-6-corrigir-simulado/02.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-6-corrigir-simulado/03.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-6-corrigir-simulado/04.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-6-corrigir-simulado/05.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-6-corrigir-simulado/06.png"
+      ],
+      "status": "agendado",
+      "buffer_id": "6b0f7d26f77e1a4f4aa0a4fb"
+    },
+    {
+      "id": "IG7",
+      "rede": "instagram",
+      "data": "2026-12-08T12:00:00-03:00",
+      "titulo": "Errou hoje? Ela volta amanhã",
+      "texto": "semanas/2026-12-02_semana-01/instagram/dia-7-volta-amanha/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-7-volta-amanha/01.png"
+      ],
+      "status": "agendado",
+      "buffer_id": "6b0f7d27c64318af525be2e0"
+    },
+    {
+      "id": "F1",
+      "rede": "facebook",
+      "data": "2026-12-03T19:00:00-03:00",
+      "titulo": "Para pais: o que é",
+      "texto": "semanas/2026-12-02_semana-01/facebook/F1-para-pais.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/01.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/02.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/03.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/04.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/05.png"
+      ],
+      "status": "agendado",
+      "buffer_id": "6b104f75c7377e0401999dff"
+    },
+    {
+      "id": "F2",
+      "rede": "facebook",
+      "data": "2026-12-05T19:00:00-03:00",
+      "titulo": "As 4 causas do erro",
+      "texto": "semanas/2026-12-02_semana-01/facebook/F2-quatro-causas.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/01.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/02.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/03.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/04.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/05.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/06.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/07.png"
+      ],
+      "status": "agendado",
+      "buffer_id": "6b104f75a54634fe07e37c46"
+    },
+    {
+      "id": "F3",
+      "rede": "facebook",
+      "data": "2026-12-07T19:00:00-03:00",
+      "titulo": "Folga sem culpa",
+      "texto": "semanas/2026-12-02_semana-01/facebook/F3-folga-sem-culpa.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-5-folga-sem-culpa/01.png"
+      ],
+      "status": "agendado",
+      "buffer_id": "6b104f76b35ca5c55b23bf55"
+    },
+    {
+      "id": "L1",
+      "rede": "linkedin",
+      "data": "2026-12-03T08:30:00-03:00",
+      "titulo": "Apresentação",
+      "texto": "semanas/2026-12-02_semana-01/linkedin/L1-apresentacao.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/01.png"
+      ],
+      "status": "bloqueado",
+      "buffer_id": null,
+      "obs": "Página de empresa do LinkedIn ainda não existe (verificação pede passaporte). Remarcar quando a página sair."
+    },
+    {
+      "id": "L2",
+      "rede": "linkedin",
+      "data": "2026-12-08T08:30:00-03:00",
+      "titulo": "O erro como material de estudo",
+      "texto": "semanas/2026-12-02_semana-01/linkedin/L2-erro-material-de-estudo.txt",
+      "imagens": [
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/01.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/02.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/03.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/04.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/05.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/06.png",
+        "semanas/2026-12-02_semana-01/instagram/dia-4-quatro-causas/07.png"
+      ],
+      "status": "bloqueado",
+      "buffer_id": null,
+      "obs": "Página de empresa do LinkedIn ainda não existe (verificação pede passaporte). Remarcar quando a página sair."
+    }
+  ]
+}

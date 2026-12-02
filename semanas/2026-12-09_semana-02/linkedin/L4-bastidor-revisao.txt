@@ -1,0 +1,11 @@
+Como o Calourando decide em que dia uma questão errada volta para o aluno.
+
+A revisão usa o FSRS, um algoritmo aberto de repetição espaçada. Cada vez que o aluno responde, o app estima o quanto ele ainda lembra daquela questão e marca a próxima revisão para pouco antes de ele esquecer. Quem acerta de novo vê a questão cada vez mais espaçada, até 60 dias. Quem erra volta a vê-la logo.
+
+Também decidimos não cobrar sequência diária. Perder um dia de "ofensiva" faz muito aluno desistir, então o app olha a constância da semana.
+
+Quem trabalha com educação: você usa revisão espaçada com as suas turmas? Como?
+
+https://calourando.com.br
+
+#edtech #educação #enem
