@@ -4,7 +4,7 @@ Gerado por `scripts/calendario.py` a partir dos `semana.json`. Não edite à mã
 
 Status: **pronto** = Pronto, fora do Buffer · **rascunho** = Rascunho no Buffer · **agendado** = Agendado no Buffer · **publicado** = Publicado · **bloqueado** = Bloqueado
 
-Resumo: 10 agendado, 4 bloqueado, 10 rascunho.
+Resumo: 10 agendado, 4 bloqueado, 1 publicado, 9 rascunho.
 
 ## Semana 01 · 02/12 a 08/12
 
@@ -12,7 +12,7 @@ Pasta: [`semanas/2026-12-02_semana-01`](semanas/2026-12-02_semana-01/README.md)
 
 | Data | Hora | Rede | Post | Status | Texto |
 |---|---|---|---|---|---|
-| qua 02/12 | 14:25 | Instagram | IG1 · Prazer, Calourando (fixado) | agendado | [abrir](semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/legenda.txt) |
+| qua 02/12 | 14:25 | Instagram | IG1 · Prazer, Calourando (fixado) | publicado | [abrir](semanas/2026-12-02_semana-01/instagram/dia-1-prazer-calourando/legenda.txt) |
 | qui 03/12 | 08:30 | LinkedIn | L1 · Apresentação | bloqueado | [abrir](semanas/2026-12-02_semana-01/linkedin/L1-apresentacao.txt) |
 | qui 03/12 | 12:00 | Instagram | IG2 · Como funciona, em 3 passos (fixado) | agendado | [abrir](semanas/2026-12-02_semana-01/instagram/dia-2-como-funciona/legenda.txt) |
 | qui 03/12 | 19:00 | Facebook | F1 · Para pais: o que é | agendado | [abrir](semanas/2026-12-02_semana-01/facebook/F1-para-pais.txt) |
@@ -31,7 +31,7 @@ Pasta: [`semanas/2026-12-09_semana-02`](semanas/2026-12-09_semana-02/README.md)
 
 | Data | Hora | Rede | Post | Status | Texto |
 |---|---|---|---|---|---|
-| qua 09/12 | 12:00 | Instagram | IG1 · Quiz: ENEM 2023, ferro e anemia | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/legenda.txt) |
+| qua 09/12 | 12:00 | Instagram | IG1 · Quiz: ENEM 2023, ferro e anemia | agendado | [abrir](semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/legenda.txt) |
 | qua 09/12 | 19:00 | Facebook | F4 · Quiz em família | rascunho | [abrir](semanas/2026-12-09_semana-02/facebook/F4-quiz-em-familia.txt) |
 | qui 10/12 | 08:30 | LinkedIn | L3 · Professores parceiros | bloqueado | [abrir](semanas/2026-12-09_semana-02/linkedin/L3-professores-parceiros.txt) |
 | qui 10/12 | 12:00 | Instagram | IG2 · Mito ou verdade: TRI, chute e redação | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/legenda.txt) |

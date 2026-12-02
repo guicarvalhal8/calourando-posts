@@ -6,7 +6,7 @@ Plano do Instagram (por que cada tema, fontes das afirmações): [PLANO-INSTAGRA
 
 ## qua 09/12 12:00 · Instagram · IG1 Quiz: ENEM 2023, ferro e anemia
 
-**Status:** rascunho (Buffer `6b107cf506e10dd98ff75b9c`)
+**Status:** agendado (Buffer `6b107cf506e10dd98ff75b9c`)
 
 <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/01.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/02.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/03.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/04.png" width="120"> <img src="../../semanas/2026-12-09_semana-02/instagram/dia-1-questao-anemia/05.png" width="120">
 

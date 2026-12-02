@@ -6,7 +6,7 @@ Plano do Instagram (por que cada tema, fontes das afirmações): [PLANO-INSTAGRA
 
 ## qua 02/12 14:25 · Instagram · IG1 Prazer, Calourando (fixado)
 
-**Status:** agendado (Buffer `6b0f7cfcf77e1a4f4aa096b9`)
+**Status:** publicado (Buffer `6b0f7cfcf77e1a4f4aa096b9`)
   
 **Obs.:** Saiu do horário de 12h para 14h25 (o das 12h já tinha passado).
 
