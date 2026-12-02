@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Central de posts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm newsroom production desk; clear, practical, no decoration.
+   IDEA: the editor's pauta board: every post is a slip that moves from idea to published.
+   PICTURE: the working board itself: the stock meter and the next posts first, then board, calendar and list.
+   COLOUR and TYPE: white sheet, ink, carmine for alerts, prussian for actions; each network keeps its own tint. Literata titles, Hanken Grotesk text.
+   LAYOUT: modest title, sticky tab row, one view at a time; columns scroll sideways on a phone. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--paper:light-dark(#f5f5f2,#171b22);--line:light-dark(#e3e3de,#2a303a);--ink:light-dark(#10131a,#e8e9ec);--mute:light-dark(#5b606b,#a0a6b1);--act:light-dark(#0b4f8a,#7fb6ea);--alert:light-dark(#c1121f,#ff7a83)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,4vw,40px)}h2{font-size:22px;margin-bottom:12px}h3{font-size:17px}
+.band{padding:20px max(4vw,16px)}
+header.band{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;justify-content:space-between;padding-bottom:8px}
+.sub{color:var(--mute);font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:8px max(4vw,16px)}
+nav .tabs{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;padding:10px 14px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:500}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+nav .filt{display:flex;gap:8px;margin-inline-start:auto;flex-wrap:wrap}
+select,input,textarea,button{font:inherit;font-size:16px;color:var(--ink)}
+select,input,textarea{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;min-height:44px;width:100%}
+nav select{width:auto}
+textarea{min-height:110px;resize:vertical}
+button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-weight:500}
+button.pri{background:var(--act);border-color:var(--act);color:var(--bg)}
+button.del{color:var(--alert)}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.box{background:var(--paper);border-radius:12px;padding:18px}
+.big{font-family:Literata,serif;font-size:clamp(34px,5vw,52px);line-height:1;font-weight:600}
+.meter{height:12px;background:var(--line);border-radius:6px;overflow:hidden;margin:12px 0 6px}.meter i{display:block;height:100%;background:var(--act)}
+.meter.low i{background:var(--alert)}
+.chip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap;color:#fff}
+.slip{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);border-left:5px solid var(--c,#888);border-radius:8px;padding:8px 10px;margin-bottom:8px;cursor:pointer;font-weight:400;min-height:auto}
+.slip b{display:block;font-weight:600;margin-top:2px}
+.slip small{color:var(--mute);font-size:13px}
+ul.plain{list-style:none;margin:0;padding:0}ul.plain li{padding:8px 0;border-top:1px solid var(--line)}
+.alert{color:var(--alert);font-weight:600}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.col{background:var(--paper);border-radius:12px;padding:10px;scroll-snap-align:start;min-height:200px}
+.col h3{display:flex;justify-content:space-between;margin:4px 2px 10px}
+.col.over{outline:2px dashed var(--act)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.day{background:var(--paper);border-radius:10px;padding:8px;min-height:180px}
+.day.today{outline:2px solid var(--act)}
+.day h3{font-size:15px;display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.day h3 button{min-height:32px;padding:0 10px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n{white-space:nowrap}
+tr.row{cursor:pointer}tr.row:hover{background:var(--paper)}
+a{color:var(--act)}
+#ov{position:fixed;inset:0;background:rgb(0 0 0/.45);display:none;align-items:start;justify-content:center;padding:4vh 12px;z-index:20;overflow:auto}
+#ov.on{display:flex}
+#dlg{background:var(--bg);border-radius:14px;padding:20px;width:min(640px,100%)}
+#dlg form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#dlg label{display:grid;gap:4px;font-size:14px;font-weight:500}
+#dlg .w{grid-column:1/-1}
+#dlg .acts{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap;justify-content:end}
+#msg{margin:0 max(4vw,16px);padding:12px 14px;border-radius:10px;background:var(--paper);display:none}
+@media(max-width:760px){.week{grid-template-columns:minmax(0,1fr)}.day{min-height:0}}
+@media(max-width:600px){#dlg form{grid-template-columns:minmax(0,1fr)}nav .filt{margin-inline-start:0;width:100%}nav .filt select{flex:1}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.slip{transition:transform .15s}.slip:hover{transform:translateX(2px)}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div><h1>Central de posts</h1><p class="sub" id="sub">Carregando os posts…</p></div>
+  <button class="pri" id="novo" type="button">Novo post</button>
+</header>
+<nav>
+  <div class="tabs" id="tabs">
+    <a href="#painel">Painel</a><a href="#quadro">Quadro</a><a href="#calendario">Calendário</a><a href="#lista">Lista</a><a href="#canais">Canais</a>
+  </div>
+  <div class="filt">
+    <select id="fApp" aria-label="Filtrar por app"></select>
+    <select id="fRede" aria-label="Filtrar por rede"></select>
+  </div>
+</nav>
+<p id="msg" role="status"></p>
+<main class="band" id="view"></main>
+<div id="ov"><div id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgT"></div></div>
+<script>
+{
+const ST=["Ideia","Produzindo","Pronto","Rascunho","Agendado","Publicado","Bloqueado"];
+const STC={Ideia:"#7b808a",Produzindo:"#b7791f",Pronto:"#0b4f8a",Rascunho:"#0f766e",Agendado:"#15803d",Publicado:"#3d4350",Bloqueado:"#c1121f"};
+const REDEC={Instagram:"#c1357a",Facebook:"#1f5fbf",LinkedIn:"#0a7c8c",TikTok:"#222831",YouTube:"#d7261e"};
+const META=14, LIMITE=10;
+let db=null, posts=[], canais=[], fApp="", fRede="", semana=null;
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const pd=s=>{const[a,b,c]=String(s).split("-").map(Number);return new Date(a,b-1,c)};
+const hoje=ymd(new Date());
+const DIA=["dom","seg","ter","qua","qui","sex","sáb"];
+const br=s=>s?(d=>DIA[d.getDay()]+" "+pad(d.getDate())+"/"+pad(d.getMonth()+1))(pd(s)):"sem data";
+const dias=(a,b)=>Math.round((pd(b)-pd(a))/864e5);
+const corRede=r=>REDEC[r]||"#6b7280";
+const chip=(t,c)=>`<span class="chip" style="background:${c}">${esc(t)}</span>`;
+const link=u=>/^https:\/\//.test(u||"")?`<a href="${esc(u)}" target="_blank" rel="noopener">abrir</a>`:"";
+const vis=()=>posts.filter(p=>(!fApp||p.app===fApp)&&(!fRede||p.rede===fRede));
+const ord=a=>a.slice().sort((x,y)=>((x.data||"9")+(x.hora||"")).localeCompare((y.data||"9")+(y.hora||"")));
+const uniq=a=>[...new Set(a.filter(Boolean))].sort();
+function say(t){const m=$("#msg");m.textContent=t;m.style.display=t?"block":"none"}
+
+function slip(p){return `<button class="slip" type="button" data-id="${esc(p.id)}" draggable="true" style="--c:${corRede(p.rede)}">
+<small>${esc(br(p.data))}${p.hora?" · "+esc(p.hora):""} · ${esc(p.rede||"")}${apps().length>1?" · "+esc(p.app||""):""}</small><b>${esc(p.titulo||"Sem título")}</b></button>`}
+const apps=()=>uniq(posts.map(p=>p.app).concat(canais.map(c=>c.app)));
+
+function painel(){
+  const v=vis(), prontos=v.filter(p=>["Pronto","Rascunho","Agendado"].includes(p.status)&&p.data>=hoje);
+  const ate=prontos.reduce((m,p)=>p.data>m?p.data:m,""), frente=ate?dias(hoje,ate)+1:0;
+  const fila=posts.filter(p=>p.status==="Agendado"&&p.data>=hoje).length;
+  const prox=ord(v.filter(p=>p.data>=hoje&&!["Publicado","Ideia"].includes(p.status))).slice(0,6);
+  const att=[];
+  ord(v.filter(p=>p.data&&p.data<hoje&&["Agendado","Rascunho","Pronto","Produzindo"].includes(p.status))).forEach(p=>att.push([p,p.status==="Agendado"?"já passou da data: confira se saiu e marque Publicado":"a data passou e não foi publicado"]));
+  ord(v.filter(p=>p.data>=hoje&&dias(hoje,p.data)<=3&&["Rascunho","Pronto","Produzindo"].includes(p.status))).forEach(p=>att.push([p,"sai em até 3 dias e ainda não está agendado"]));
+  const bloq=v.filter(p=>p.status==="Bloqueado");
+  const canaisV=uniq(v.map(p=>(p.app||"")+"|"+(p.rede||"")));
+  const linhas=canaisV.map(k=>{const[a,r]=k.split("|"),ps=v.filter(p=>p.app===a&&p.rede===r);
+    const c=s=>ps.filter(p=>p.status===s).length, at=ps.filter(p=>["Pronto","Rascunho","Agendado"].includes(p.status)&&p.data>=hoje).reduce((m,p)=>p.data>m?p.data:m,"");
+    return `<tr><td>${esc(a)}</td><td>${chip(r,corRede(r))}</td><td class="n">${c("Ideia")+c("Produzindo")}</td><td class="n">${c("Pronto")+c("Rascunho")}</td><td class="n">${c("Agendado")}</td><td class="n">${c("Publicado")}</td><td class="n ${c("Bloqueado")?"alert":""}">${c("Bloqueado")}</td><td class="n">${at?esc(br(at)):"<span class=alert>nada pronto</span>"}</td></tr>`}).join("");
+  return `<div class="grid">
+<div class="box"><h3>Conteúdo garantido</h3><div class="big">${frente} dias</div>
+<div class="meter ${frente<7?"low":""}"><i style="width:${Math.min(100,frente/META*100)}%"></i></div>
+<p class="sub">${ate?"Pronto, em rascunho ou agendado até "+esc(br(ate))+".":"Nenhum post pronto daqui para frente."} A regra é ter a semana atual e mais uma: ${META} dias.</p></div>
+<div class="box"><h3>Fila do Buffer</h3><div class="big">${fila}/${LIMITE}</div>
+<div class="meter ${fila>=LIMITE?"low":""}"><i style="width:${Math.min(100,fila/LIMITE*100)}%"></i></div>
+<p class="sub">${fila>=LIMITE?"Fila cheia: os próximos entram conforme estes saírem.":"Cabem mais "+(LIMITE-fila)+" agendados no plano grátis."}</p></div>
+<div class="box"><h3>Próximos posts</h3>${prox.length?prox.map(slip).join(""):"<p class=sub>Nada marcado daqui para frente.</p>"}</div>
+<div class="box"><h3>Precisa de atenção</h3><ul class="plain">${att.length?att.map(([p,t])=>`<li><button class="slip" type="button" data-id="${esc(p.id)}" style="--c:${STC[p.status]}"><small>${esc(br(p.data))} · ${esc(p.rede)}</small><b>${esc(p.titulo)}</b><small>${esc(t)}</small></button></li>`).join(""):"<li class=sub>Tudo em dia.</li>"}
+${bloq.length?`<li><span class="alert">${bloq.length} bloqueado${bloq.length>1?"s":""}</span>: ${esc(uniq(bloq.map(p=>p.rede)).join(", "))}. Veja em Quadro.</li>`:""}</ul></div>
+</div>
+<h2 style="margin-top:28px">Por canal</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>App</th><th>Rede</th><th>Ideias</th><th>Prontos</th><th>Agendados</th><th>Publicados</th><th>Bloqueados</th><th>Garantido até</th></tr></thead><tbody>${linhas||"<tr><td colspan=8 class=sub>Sem posts ainda.</td></tr>"}</tbody></table></div>`}
+
+function quadro(){const v=ord(vis());
+  return `<p class="sub" style="margin-top:0">Arraste um post para outra coluna, ou toque nele para editar.</p><div class="board">${ST.map(s=>{const ps=v.filter(p=>p.status===s);
+  return `<section class="col" data-st="${s}"><h3><span>${chip(s,STC[s])}</span><span class="sub">${ps.length}</span></h3>${ps.map(slip).join("")}</section>`}).join("")}</div>`}
+
+function calendario(){
+  if(!semana){const d=new Date();d.setDate(d.getDate()-((d.getDay()+6)%7));semana=ymd(d)}
+  const ini=pd(semana), dd=[...Array(7)].map((_,i)=>{const d=new Date(ini);d.setDate(d.getDate()+i);return ymd(d)});
+  const v=ord(vis());
+  return `<div class="bar"><button type="button" data-sem="-7">Semana anterior</button><button type="button" data-sem="0">Esta semana</button><button type="button" data-sem="7">Próxima semana</button>
+<span class="sub">${esc(br(dd[0]))} a ${esc(br(dd[6]))}</span></div>
+<div class="week">${dd.map(d=>`<section class="day ${d===hoje?"today":""}"><h3><span>${esc(br(d))}</span><button type="button" data-add="${d}" aria-label="Novo post em ${esc(br(d))}">+</button></h3>
+${v.filter(p=>p.data===d).map(p=>slip(p).replace("</b>",`</b><small>${esc(p.status)}</small>`)).join("")}</section>`).join("")}</div>
+${v.some(p=>!p.data)?`<h2 style="margin-top:24px">Sem data</h2>${v.filter(p=>!p.data).map(slip).join("")}`:""}`}
+
+function lista(){const q=($("#busca")?.value||"").toLowerCase();
+  const v=ord(vis()).filter(p=>!q||JSON.stringify(p).toLowerCase().includes(q));
+  return `<div class="bar"><input id="busca" type="search" placeholder="Buscar por título, pilar, observação…" value="${esc(q)}" style="max-width:420px"><span class="sub">${v.length} posts</span></div>
+<table class="stack"><thead><tr><th>Data</th><th>Hora</th><th>App</th><th>Rede</th><th>Título</th><th>Status</th><th>Pilar</th><th>Formato</th><th>Texto</th></tr></thead><tbody>
+${v.map(p=>`<tr class="row" data-id="${esc(p.id)}"><td class="n">${esc(br(p.data))}</td><td class="n">${esc(p.hora)}</td><td>${esc(p.app)}</td><td>${chip(p.rede,corRede(p.rede))}</td><td>${esc(p.titulo)}</td><td>${chip(p.status,STC[p.status]||"#666")}</td><td>${esc(p.pilar)}</td><td>${esc(p.formato)}</td><td>${link(p.link)}</td></tr>`).join("")}</tbody></table>`}
+
+function canaisV(){return `<div class="bar"><button class="pri" type="button" id="novoCanal">Novo canal</button><span class="sub">Cada rede de cada app, com o ritmo combinado.</span></div>
+<div class="grid">${canais.slice().sort((a,b)=>(a.app+a.rede).localeCompare(b.app+b.rede)).map(c=>`<button class="slip box" type="button" data-canal="${esc(c.id)}" style="--c:${corRede(c.rede)}">
+<small>${esc(c.app)}</small><b>${esc(c.rede)} ${c.perfil?"· "+esc(c.perfil):""}</b><small>${esc(c.situacao)}</small>
+<p style="margin:8px 0 0">${esc(c.frequencia)}${c.dias?" · "+esc(c.dias):""}</p><small>${esc(c.publico)}</small>${c.obs?`<p class="sub" style="margin:6px 0 0">${esc(c.obs)}</p>`:""}</button>`).join("")||"<p class=sub>Nenhum canal cadastrado.</p>"}</div>`}
+
+const VIEWS={painel,quadro,calendario,lista,canais:canaisV};
+function render(){
+  const h=location.hash.slice(1), k=VIEWS[h]?h:"painel";
+  document.querySelectorAll("#tabs a").forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+k));
+  const foco=document.activeElement?.id, pos=foco==="busca"?document.activeElement.selectionStart:null;
+  $("#view").innerHTML=VIEWS[k]();
+  if(foco==="busca"){const b=$("#busca");b.focus();b.setSelectionRange(pos,pos)}
+  const ops=(el,lab,vals,cur)=>{el.innerHTML=`<option value="">${lab}</option>`+vals.map(x=>`<option ${x===cur?"selected":""}>${esc(x)}</option>`).join("")};
+  ops($("#fApp"),"Todos os apps",apps(),fApp);ops($("#fRede"),"Todas as redes",uniq(posts.map(p=>p.rede).concat(canais.map(c=>c.rede))),fRede);
+  const n=posts.filter(p=>p.data>=hoje&&p.status!=="Ideia").length;
+  $("#sub").textContent=`${posts.length} posts em ${apps().length||0} app${apps().length===1?"":"s"} · ${n} daqui para frente · hoje é ${br(hoje)}`;
+}
+
+const FP=[["titulo","Título","w"],["app","App","",'list'],["rede","Rede","",'list'],["data","Data","","date"],["hora","Hora","","time"],["status","Status","","st"],["pilar","Pilar","","list"],["formato","Formato","","list"],["semana","Semana","","number"],["codigo","Código",""],["link","Link do texto (https://)","w","url"],["bufferId","ID no Buffer","w"],["obs","Observações","w","area"]];
+const FC=[["app","App","","list"],["rede","Rede","","list"],["perfil","Perfil",""],["situacao","Situação",""],["frequencia","Frequência",""],["dias","Dias e horário",""],["publico","Público","w"],["obs","Observações","w","area"]];
+let edit=null;
+function abrir(col,doc,base){
+  edit={col,id:doc?.id||null};const f=col==="posts"?FP:FC, d=doc||base||{};
+  const lists={app:apps(),rede:uniq(Object.keys(REDEC).concat(posts.map(p=>p.rede))),pilar:uniq(posts.map(p=>p.pilar)),formato:uniq(["Carrossel","Imagem única","Reels","Texto"].concat(posts.map(p=>p.formato)))};
+  $("#dlg").innerHTML=`<h2 id="dlgT">${doc?"Editar":"Novo"} ${col==="posts"?"post":"canal"}</h2><form id="frm">${f.map(([k,l,w,t])=>{const v=d[k]??"";
+  const inp=t==="area"?`<textarea name="${k}">${esc(v)}</textarea>`:t==="st"?`<select name="${k}">${ST.map(s=>`<option ${s===(v||"Ideia")?"selected":""}>${s}</option>`).join("")}</select>`:
+  `<input name="${k}" type="${["date","time","number","url"].includes(t)?t:"text"}" value="${esc(v)}" ${t==="list"?`list="l-${k}"`:""}>${t==="list"?`<datalist id="l-${k}">${(lists[k]||[]).map(x=>`<option value="${esc(x)}">`).join("")}</datalist>`:""}`;
+  return `<label class="${w}">${l}${inp}</label>`}).join("")}
+<div class="acts">${doc?`<button type="button" class="del" id="apagar">Excluir</button>`:""}<button type="button" id="fechar">Cancelar</button><button class="pri" type="submit">Salvar</button></div></form>`;
+  $("#ov").classList.add("on");$("#frm [name]").focus();
+}
+function fechar(){$("#ov").classList.remove("on");edit=null}
+async function salvar(e){e.preventDefault();if(!db)return say("Sem conexão com os dados: abra a página logado no claude.ai.");
+  const o={};new FormData(e.target).forEach((v,k)=>{o[k]=k==="semana"&&v!==""?Number(v):String(v).trim()});
+  if(o.link&&!/^https:\/\//.test(o.link))return say("O link precisa começar com https://");
+  try{const c=db.collection(edit.col);edit.id?await c.doc(edit.id).set(o):await c.add(o);fechar();say("")}catch(err){say("Não foi possível salvar: "+(err?.message||err?.code||"erro"))}}
+async function apagar(b){if(b.dataset.ok!=="1"){b.dataset.ok="1";b.textContent="Confirmar exclusão";return}
+  try{await db.collection(edit.col).doc(edit.id).delete();fechar()}catch(err){say("Não foi possível excluir.")}}
+
+document.addEventListener("click",e=>{const t=e.target.closest("button,tr.row");if(!t)return;
+  if(t.id==="novo")return abrir("posts",null,{status:"Ideia",app:fApp||apps()[0]||"",rede:fRede});
+  if(t.id==="novoCanal")return abrir("canais",null,{app:fApp||apps()[0]||""});
+  if(t.id==="fechar")return fechar();if(t.id==="apagar")return apagar(t);
+  if(t.dataset.add)return abrir("posts",null,{data:t.dataset.add,status:"Ideia",app:fApp||apps()[0]||"",rede:fRede});
+  if(t.dataset.sem){const n=+t.dataset.sem;if(!n)semana=null;else{const d=pd(semana);d.setDate(d.getDate()+n);semana=ymd(d)}return render()}
+  if(t.dataset.canal)return abrir("canais",canais.find(c=>c.id===t.dataset.canal));
+  if(t.dataset.id){const p=posts.find(x=>x.id===t.dataset.id);if(p)abrir("posts",p)}});
+$("#ov").addEventListener("click",e=>{if(e.target.id==="ov")fechar()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&edit)fechar()});
+document.addEventListener("submit",salvar);
+document.addEventListener("input",e=>{if(e.target.id==="busca")render()});
+$("#fApp").addEventListener("change",e=>{fApp=e.target.value;render()});
+$("#fRede").addEventListener("change",e=>{fRede=e.target.value;render()});
+document.addEventListener("dragstart",e=>{const s=e.target.closest(".slip[data-id]");if(s)e.dataTransfer.setData("text/plain",s.dataset.id)});
+document.addEventListener("dragover",e=>{const c=e.target.closest(".col");if(c){e.preventDefault();c.classList.add("over")}});
+document.addEventListener("dragleave",e=>{const c=e.target.closest(".col");if(c)c.classList.remove("over")});
+document.addEventListener("drop",async e=>{const c=e.target.closest(".col");if(!c||!db)return;e.preventDefault();c.classList.remove("over");
+  const id=e.dataTransfer.getData("text/plain"),p=posts.find(x=>x.id===id);if(!p||p.status===c.dataset.st)return;
+  try{await db.collection("posts").doc(id).update({status:c.dataset.st})}catch(err){say("Não foi possível mudar o status.")}});
+window.addEventListener("hashchange",render);
+render();
+
+(async()=>{
+  const t=setTimeout(()=>say("Os dados ainda não chegaram. Confira a conexão; a página continua tentando."),10000);
+  db=await window.claude?.use?.("db").catch(()=>null);
+  if(!db){clearTimeout(t);$("#sub").textContent="Sem dados";return say("Os dados só aparecem com a página aberta no claude.ai, com a sua conta.")}
+  const fail=e=>{clearTimeout(t);say("Não foi possível ler os dados ("+(e?.code||"erro")+").")};
+  db.collection("posts").onSnapshot(s=>{if(!s.metadata.fromCache){clearTimeout(t);say("")}posts=s.docs.map(d=>({...d.data(),id:d.id}));render()},fail);
+  db.collection("canais").onSnapshot(s=>{canais=s.docs.map(d=>({...d.data(),id:d.id}));render()},fail);
+})();
+}
+</script>
+</body>
+</html>
