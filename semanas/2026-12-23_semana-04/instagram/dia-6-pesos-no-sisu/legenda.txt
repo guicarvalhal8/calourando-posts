@@ -1,0 +1,14 @@
+Com as mesmas notas, um aluno pode ter 612 num curso e 643 em outro. A diferença está nos pesos.
+
+No Sisu, cada curso escolhe um peso para cada área. Neste exemplo, com redação 700, Linguagens 650, Humanas 620, Natureza 580 e Matemática 600:
+Sem peso, a média é 630.
+Curso A, com peso 3 em Natureza e Matemática: 612,2.
+Curso B, com peso 3 em Redação e Humanas: 643,3.
+
+Antes de escolher o curso, olhe os pesos. Eles mostram onde vale mais a pena estudar.
+
+Você já conferiu os pesos do curso que quer? Comente sim ou não.
+
+A calculadora do Sisu do Calourando usa os pesos de cada curso: calourando.com.br (o link também está na bio).
+
+#sisu #enem #enem2027 #notadecorte #vestibular

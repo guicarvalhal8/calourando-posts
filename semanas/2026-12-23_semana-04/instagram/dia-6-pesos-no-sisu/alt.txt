@@ -1,0 +1,5 @@
+Fundo escuro com "Mesma nota, cursos diferentes." e "O peso de cada área muda a sua média no Sisu."
+As notas de um aluno: Redação 700, Linguagens 650, Humanas 620, Natureza 580, Matemática 600. Sem peso, a média é 630.
+Curso A, peso 3 em Natureza e Matemática: 700 × 1, 650 × 1, 620 × 1, 580 × 3, 600 × 3. Média 612,2.
+Curso B, peso 3 em Redação e Humanas: 700 × 3, 650 × 1, 620 × 3, 580 × 1, 600 × 1. Média 643,3.
+Fechamento: "Veja os pesos do seu curso." A calculadora do Sisu do Calourando usa os pesos e as notas de corte de cada curso.

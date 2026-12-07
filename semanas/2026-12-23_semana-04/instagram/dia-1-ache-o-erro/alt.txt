@@ -1,0 +1,5 @@
+Fundo escuro com "Ache o erro." e "A conta tem 4 linhas. Uma está errada."
+Problema: uma camiseta custava R$ 80; a loja aumentou o preço em 25% e depois deu 25% de desconto; qual é o preço final? Conta do aluno: 1, aumento 80 × 1,25 = 100; 2, desconto 25% de 80 = 20; 3, preço final 100 − 20 = 80; 4, resposta: voltou a R$ 80.
+Texto: qual linha tem o erro? Comente 1, 2, 3 ou 4 antes de arrastar.
+Resposta: linha 2. O desconto vale sobre o preço novo; 25% de 100 são 25. Preço final: 100 − 25 = R$ 75.
+Fechamento: "Aumento e desconto caem muito." Treine porcentagem com questões oficiais no Calourando.

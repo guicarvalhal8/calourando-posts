@@ -1,0 +1,4 @@
+Fundo escuro com a pergunta "Onde cai a Matemática do ENEM?" e "Contamos 749 questões de 17 provas."
+Gráfico de barras, a Matemática do ENEM por assunto: números e operações 18%, álgebra e funções 16%, medidas 15%, geometria 14%, estatística e probabilidade 13%, proporção e variação 12%, gráficos e tabelas 11%. Fonte: aplicação regular do ENEM de 2009 a 2025, pela competência da Matriz de Referência do Inep, contagem do Calourando.
+Texto: nenhum assunto passa de 18%; dá para ganhar ponto em todos.
+Fechamento: "Veja onde você erra." No Calourando cada questão é ligada à sua habilidade da Matriz e o desempenho aparece por assunto.

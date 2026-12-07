@@ -1,0 +1,106 @@
+{
+  "semana": 4,
+  "inicio": "2026-12-23",
+  "fim": "2026-12-29",
+  "posts": [
+    {
+      "id": "IG1",
+      "rede": "instagram",
+      "data": "2026-12-23T12:00:00-03:00",
+      "titulo": "Ache o erro: porcentagem",
+      "texto": "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/01.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/02.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/03.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG2",
+      "rede": "instagram",
+      "data": "2026-12-24T12:00:00-03:00",
+      "titulo": "Glossário do ENEM",
+      "texto": "semanas/2026-12-23_semana-04/instagram/dia-2-glossario-enem/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-23_semana-04/instagram/dia-2-glossario-enem/01.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG3",
+      "rede": "instagram",
+      "data": "2026-12-25T12:00:00-03:00",
+      "titulo": "Feliz Natal",
+      "texto": "semanas/2026-12-23_semana-04/instagram/dia-3-feliz-natal/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-23_semana-04/instagram/dia-3-feliz-natal/01.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG4",
+      "rede": "instagram",
+      "data": "2026-12-26T12:00:00-03:00",
+      "titulo": "ProUni ou FIES?",
+      "texto": "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/01.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/02.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/03.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/04.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG5",
+      "rede": "instagram",
+      "data": "2026-12-27T12:00:00-03:00",
+      "titulo": "3 perguntas para fechar 2026",
+      "texto": "semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/01.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/02.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/03.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/04.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/05.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG6",
+      "rede": "instagram",
+      "data": "2026-12-28T12:00:00-03:00",
+      "titulo": "Pesos no Sisu",
+      "texto": "semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/01.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/02.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/03.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/04.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/05.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG7",
+      "rede": "instagram",
+      "data": "2026-12-29T12:00:00-03:00",
+      "titulo": "Complete a frase: 2027",
+      "texto": "semanas/2026-12-23_semana-04/instagram/dia-7-complete-a-frase/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-23_semana-04/instagram/dia-7-complete-a-frase/01.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    }
+  ]
+}

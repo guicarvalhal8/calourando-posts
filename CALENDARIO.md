@@ -4,7 +4,7 @@ Gerado por `scripts/calendario.py` a partir dos `semana.json`. Não edite à mã
 
 Status: **pronto** = Pronto, fora do Buffer · **rascunho** = Rascunho no Buffer · **agendado** = Agendado no Buffer · **publicado** = Publicado · **bloqueado** = Bloqueado
 
-Resumo: 10 agendado, 4 bloqueado, 1 publicado, 9 rascunho.
+Resumo: 10 agendado, 4 bloqueado, 14 pronto, 1 publicado, 9 rascunho.
 
 ## Semana 01 · 02/12 a 08/12
 
@@ -43,3 +43,31 @@ Pasta: [`semanas/2026-12-09_semana-02`](semanas/2026-12-09_semana-02/README.md)
 | seg 14/12 | 12:00 | Instagram | IG6 · 5 palavras do enunciado | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-6-palavras-do-enunciado/legenda.txt) |
 | ter 15/12 | 08:30 | LinkedIn | L4 · Bastidor: como a revisão escolhe o dia | bloqueado | [abrir](semanas/2026-12-09_semana-02/linkedin/L4-bastidor-revisao.txt) |
 | ter 15/12 | 12:00 | Instagram | IG7 · Tudo o que vem dentro do app | rascunho | [abrir](semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/legenda.txt) |
+
+## Semana 03 · 16/12 a 22/12
+
+Pasta: [`semanas/2026-12-16_semana-03`](semanas/2026-12-16_semana-03/README.md)
+
+| Data | Hora | Rede | Post | Status | Texto |
+|---|---|---|---|---|---|
+| qua 16/12 | 12:00 | Instagram | IG1 · Como é a prova, dia por dia | pronto | [abrir](semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/legenda.txt) |
+| qui 17/12 | 12:00 | Instagram | IG2 · Reler ou fazer questão? | pronto | [abrir](semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/legenda.txt) |
+| sex 18/12 | 12:00 | Instagram | IG3 · Tempo por questão | pronto | [abrir](semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/legenda.txt) |
+| sáb 19/12 | 12:00 | Instagram | IG4 · Onde cai a Matemática | pronto | [abrir](semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/legenda.txt) |
+| dom 20/12 | 12:00 | Instagram | IG5 · Flashcard que funciona | pronto | [abrir](semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/legenda.txt) |
+| seg 21/12 | 12:00 | Instagram | IG6 · Repertório: o que conta | pronto | [abrir](semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/legenda.txt) |
+| ter 22/12 | 12:00 | Instagram | IG7 · Bingo do vestibulando | pronto | [abrir](semanas/2026-12-16_semana-03/instagram/dia-7-bingo-do-vestibulando/legenda.txt) |
+
+## Semana 04 · 23/12 a 29/12
+
+Pasta: [`semanas/2026-12-23_semana-04`](semanas/2026-12-23_semana-04/README.md)
+
+| Data | Hora | Rede | Post | Status | Texto |
+|---|---|---|---|---|---|
+| qua 23/12 | 12:00 | Instagram | IG1 · Ache o erro: porcentagem | pronto | [abrir](semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/legenda.txt) |
+| qui 24/12 | 12:00 | Instagram | IG2 · Glossário do ENEM | pronto | [abrir](semanas/2026-12-23_semana-04/instagram/dia-2-glossario-enem/legenda.txt) |
+| sex 25/12 | 12:00 | Instagram | IG3 · Feliz Natal | pronto | [abrir](semanas/2026-12-23_semana-04/instagram/dia-3-feliz-natal/legenda.txt) |
+| sáb 26/12 | 12:00 | Instagram | IG4 · ProUni ou FIES? | pronto | [abrir](semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/legenda.txt) |
+| dom 27/12 | 12:00 | Instagram | IG5 · 3 perguntas para fechar 2026 | pronto | [abrir](semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/legenda.txt) |
+| seg 28/12 | 12:00 | Instagram | IG6 · Pesos no Sisu | pronto | [abrir](semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/legenda.txt) |
+| ter 29/12 | 12:00 | Instagram | IG7 · Complete a frase: 2027 | pronto | [abrir](semanas/2026-12-23_semana-04/instagram/dia-7-complete-a-frase/legenda.txt) |

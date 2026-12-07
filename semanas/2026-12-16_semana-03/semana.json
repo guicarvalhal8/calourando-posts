@@ -1,0 +1,113 @@
+{
+  "semana": 3,
+  "inicio": "2026-12-16",
+  "fim": "2026-12-22",
+  "posts": [
+    {
+      "id": "IG1",
+      "rede": "instagram",
+      "data": "2026-12-16T12:00:00-03:00",
+      "titulo": "Como é a prova, dia por dia",
+      "texto": "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/01.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/02.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/03.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/04.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/05.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG2",
+      "rede": "instagram",
+      "data": "2026-12-17T12:00:00-03:00",
+      "titulo": "Reler ou fazer questão?",
+      "texto": "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/01.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/02.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/03.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/04.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG3",
+      "rede": "instagram",
+      "data": "2026-12-18T12:00:00-03:00",
+      "titulo": "Tempo por questão",
+      "texto": "semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/01.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/02.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/03.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/04.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/05.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG4",
+      "rede": "instagram",
+      "data": "2026-12-19T12:00:00-03:00",
+      "titulo": "Onde cai a Matemática",
+      "texto": "semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/01.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/02.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/03.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/04.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG5",
+      "rede": "instagram",
+      "data": "2026-12-20T12:00:00-03:00",
+      "titulo": "Flashcard que funciona",
+      "texto": "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/01.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/02.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/03.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/04.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/05.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG6",
+      "rede": "instagram",
+      "data": "2026-12-21T12:00:00-03:00",
+      "titulo": "Repertório: o que conta",
+      "texto": "semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/01.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/02.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/03.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/04.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/05.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    },
+    {
+      "id": "IG7",
+      "rede": "instagram",
+      "data": "2026-12-22T12:00:00-03:00",
+      "titulo": "Bingo do vestibulando",
+      "texto": "semanas/2026-12-16_semana-03/instagram/dia-7-bingo-do-vestibulando/legenda.txt",
+      "imagens": [
+        "semanas/2026-12-16_semana-03/instagram/dia-7-bingo-do-vestibulando/01.png"
+      ],
+      "status": "pronto",
+      "buffer_id": null
+    }
+  ]
+}
