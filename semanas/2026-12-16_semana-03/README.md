@@ -6,7 +6,7 @@ Plano do Instagram (por que cada tema, fontes das afirmações): [PLANO-INSTAGRA
 
 ## qua 16/12 12:00 · Instagram · IG1 Como é a prova, dia por dia
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f4733eb5c4cdc5e4526`)
 
 <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/04.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/05.png" width="120">
 
@@ -27,7 +27,7 @@ Treine as 4 áreas e a redação em calourando.com.br (o link também está na b
 
 ## qua 16/12 19:00 · Facebook · F7 Como é a prova, para pais
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f47c54b0ff2c971bd06`)
 
 <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/04.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/05.png" width="120">
 
@@ -47,7 +47,7 @@ https://calourando.com.br
 
 ## qui 17/12 12:00 · Instagram · IG2 Reler ou fazer questão?
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f48e32eb2caf201894c`)
 
 <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/04.png" width="120">
 
@@ -67,7 +67,7 @@ São 6.786 questões oficiais com comentário em calourando.com.br (o link tamb�
 
 ## sex 18/12 12:00 · Instagram · IG3 Tempo por questão
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f48214dac02092962ab`)
 
 <img src="../../semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/04.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/05.png" width="120">
 
@@ -88,7 +88,7 @@ Os simulados do Calourando têm cronômetro: calourando.com.br (o link também e
 
 ## sex 18/12 19:00 · Facebook · F8 Reler ou fazer questão
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f49e32eb2caf2018983`)
 
 <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/04.png" width="120">
 
@@ -108,7 +108,7 @@ https://calourando.com.br
 
 ## sáb 19/12 12:00 · Instagram · IG4 Onde cai a Matemática
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f77c706e62d561d9c6e`)
 
 <img src="../../semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/04.png" width="120">
 
@@ -130,7 +130,7 @@ Treine Matemática por assunto em calourando.com.br (o link também está na bio
 
 ## dom 20/12 12:00 · Instagram · IG5 Flashcard que funciona
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f781a952c2c383b0ac7`)
 
 <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/04.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/05.png" width="120">
 
@@ -152,7 +152,7 @@ Os flashcards do Calourando estão em todos os planos, inclusive no grátis: cal
 
 ## dom 20/12 19:00 · Facebook · F9 Flashcard em família
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f78214dac020929749a`)
 
 <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/04.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/05.png" width="120">
 
@@ -170,7 +170,7 @@ https://calourando.com.br
 
 ## seg 21/12 12:00 · Instagram · IG6 Repertório: o que conta
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f79c706e62d561d9d1f`)
 
 <img src="../../semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/04.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/05.png" width="120">
 
@@ -192,7 +192,7 @@ Tem repertórios por tema em calourando.com.br (o link também está na bio).
 
 ## ter 22/12 12:00 · Instagram · IG7 Bingo do vestibulando
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f7ac706e62d561d9d42`)
 
 <img src="../../semanas/2026-12-16_semana-03/instagram/dia-7-bingo-do-vestibulando/01.png" width="120">
 

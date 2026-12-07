@@ -6,7 +6,7 @@ Plano do Instagram (por que cada tema, fontes das afirmações): [PLANO-INSTAGRA
 
 ## qua 23/12 12:00 · Instagram · IG1 Ache o erro: porcentagem
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f9bc54b0ff2c971e34e`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png" width="120">
 
@@ -26,7 +26,7 @@ Treine porcentagem com questões oficiais em calourando.com.br (o link também e
 
 ## qua 23/12 19:00 · Facebook · F10 Ache o erro em família
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f9c1a952c2c383b1903`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png" width="120">
 
@@ -46,7 +46,7 @@ https://calourando.com.br
 
 ## qui 24/12 12:00 · Instagram · IG2 Glossário do ENEM
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f9d33eb5c4cdc5e6d77`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-2-glossario-enem/01.png" width="120">
 
@@ -66,7 +66,7 @@ Estude para o ENEM com questões oficiais em calourando.com.br (o link também e
 
 ## sex 25/12 12:00 · Instagram · IG3 Feliz Natal
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f9d33eb5c4cdc5e6f5f`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-3-feliz-natal/01.png" width="120">
 
@@ -84,7 +84,7 @@ calourando.com.br (o link também está na bio).
 
 ## sex 25/12 19:00 · Facebook · F11 Feliz Natal
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160f9e214dac02092989ac`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-3-feliz-natal/01.png" width="120">
 
@@ -100,7 +100,7 @@ https://calourando.com.br
 
 ## sáb 26/12 12:00 · Instagram · IG4 ProUni ou FIES?
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160fca214dac020929a9bf`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/04.png" width="120">
 
@@ -122,7 +122,7 @@ No Calourando você busca faculdades com alunos do ProUni e do FIES: calourando.
 
 ## dom 27/12 12:00 · Instagram · IG5 3 perguntas para fechar 2026
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160fca1a952c2c383b39ae`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/04.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/05.png" width="120">
 
@@ -144,7 +144,7 @@ O plano de estudos do Calourando organiza a sua semana: calourando.com.br (o lin
 
 ## dom 27/12 19:00 · Facebook · F12 ProUni ou FIES
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160fcbc706e62d561dcc13`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/04.png" width="120">
 
@@ -166,7 +166,7 @@ https://calourando.com.br
 
 ## seg 28/12 12:00 · Instagram · IG6 Pesos no Sisu
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160fcbe32eb2caf201db28`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/04.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/05.png" width="120">
 
@@ -189,7 +189,7 @@ A calculadora do Sisu do Calourando usa os pesos de cada curso: calourando.com.b
 
 ## ter 29/12 12:00 · Instagram · IG7 Complete a frase: 2027
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b160fcc33eb5c4cdc5e91fa`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-7-complete-a-frase/01.png" width="120">
 

@@ -16,8 +16,8 @@
         "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/04.png",
         "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/05.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160f4733eb5c4cdc5e4526"
     },
     {
       "id": "F7",
@@ -32,7 +32,8 @@
         "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/04.png",
         "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/05.png"
       ],
-      "status": "pronto"
+      "status": "rascunho",
+      "buffer_id": "6b160f47c54b0ff2c971bd06"
     },
     {
       "id": "IG2",
@@ -46,8 +47,8 @@
         "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/03.png",
         "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/04.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160f48e32eb2caf201894c"
     },
     {
       "id": "IG3",
@@ -62,8 +63,8 @@
         "semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/04.png",
         "semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/05.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160f48214dac02092962ab"
     },
     {
       "id": "F8",
@@ -77,7 +78,8 @@
         "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/03.png",
         "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/04.png"
       ],
-      "status": "pronto"
+      "status": "rascunho",
+      "buffer_id": "6b160f49e32eb2caf2018983"
     },
     {
       "id": "IG4",
@@ -91,8 +93,8 @@
         "semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/03.png",
         "semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/04.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160f77c706e62d561d9c6e"
     },
     {
       "id": "IG5",
@@ -107,8 +109,8 @@
         "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/04.png",
         "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/05.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160f781a952c2c383b0ac7"
     },
     {
       "id": "F9",
@@ -123,7 +125,8 @@
         "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/04.png",
         "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/05.png"
       ],
-      "status": "pronto"
+      "status": "rascunho",
+      "buffer_id": "6b160f78214dac020929749a"
     },
     {
       "id": "IG6",
@@ -138,8 +141,8 @@
         "semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/04.png",
         "semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/05.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160f79c706e62d561d9d1f"
     },
     {
       "id": "IG7",
@@ -150,8 +153,8 @@
       "imagens": [
         "semanas/2026-12-16_semana-03/instagram/dia-7-bingo-do-vestibulando/01.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160f7ac706e62d561d9d42"
     }
   ]
 }

@@ -16,8 +16,8 @@
         "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png",
         "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160f9bc54b0ff2c971e34e"
     },
     {
       "id": "F10",
@@ -32,7 +32,8 @@
         "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png",
         "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png"
       ],
-      "status": "pronto"
+      "status": "rascunho",
+      "buffer_id": "6b160f9c1a952c2c383b1903"
     },
     {
       "id": "IG2",
@@ -43,8 +44,8 @@
       "imagens": [
         "semanas/2026-12-23_semana-04/instagram/dia-2-glossario-enem/01.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160f9d33eb5c4cdc5e6d77"
     },
     {
       "id": "IG3",
@@ -55,8 +56,8 @@
       "imagens": [
         "semanas/2026-12-23_semana-04/instagram/dia-3-feliz-natal/01.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160f9d33eb5c4cdc5e6f5f"
     },
     {
       "id": "F11",
@@ -67,7 +68,8 @@
       "imagens": [
         "semanas/2026-12-23_semana-04/instagram/dia-3-feliz-natal/01.png"
       ],
-      "status": "pronto"
+      "status": "rascunho",
+      "buffer_id": "6b160f9e214dac02092989ac"
     },
     {
       "id": "IG4",
@@ -81,8 +83,8 @@
         "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/03.png",
         "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/04.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160fca214dac020929a9bf"
     },
     {
       "id": "IG5",
@@ -97,8 +99,8 @@
         "semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/04.png",
         "semanas/2026-12-23_semana-04/instagram/dia-5-perguntas-fim-de-ano/05.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160fca1a952c2c383b39ae"
     },
     {
       "id": "F12",
@@ -112,7 +114,8 @@
         "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/03.png",
         "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/04.png"
       ],
-      "status": "pronto"
+      "status": "rascunho",
+      "buffer_id": "6b160fcbc706e62d561dcc13"
     },
     {
       "id": "IG6",
@@ -127,8 +130,8 @@
         "semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/04.png",
         "semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/05.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160fcbe32eb2caf201db28"
     },
     {
       "id": "IG7",
@@ -139,8 +142,8 @@
       "imagens": [
         "semanas/2026-12-23_semana-04/instagram/dia-7-complete-a-frase/01.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b160fcc33eb5c4cdc5e91fa"
     }
   ]
 }
