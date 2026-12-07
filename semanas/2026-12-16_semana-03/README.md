@@ -25,6 +25,26 @@ Treine as 4 áreas e a redação em calourando.com.br (o link também está na b
 #enem #enem2027 #vestibular #estudos
 ```
 
+## qua 16/12 19:00 · Facebook · F7 Como é a prova, para pais
+
+**Status:** pronto
+
+<img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/04.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/05.png" width="120">
+
+```
+Tem ENEM em casa em 2027? Vale saber como são os dois dias de prova desde já.
+
+No 1º dia são 5h30 para Linguagens, Ciências Humanas e a redação. No 2º dia, 5h para Ciências da Natureza e Matemática. São 180 questões e uma redação, em dois domingos seguidos.
+
+O 1º dia é o mais puxado: a redação divide o tempo com 90 questões. Treinar com relógio ao longo do ano faz diferença na hora.
+
+No Calourando tem simulado das 4 áreas e redação com tema do ENEM, e dá para começar grátis.
+
+Em que ano o estudante aí de casa faz o ENEM?
+
+https://calourando.com.br
+```
+
 ## qui 17/12 12:00 · Instagram · IG2 Reler ou fazer questão?
 
 **Status:** pronto
@@ -64,6 +84,26 @@ Quanto tempo você leva na redação hoje? Comente em minutos.
 Os simulados do Calourando têm cronômetro: calourando.com.br (o link também está na bio).
 
 #enem #enem2027 #simulado #dicasenem #estudos
+```
+
+## sex 18/12 19:00 · Facebook · F8 Reler ou fazer questão
+
+**Status:** pronto
+
+<img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/04.png" width="120">
+
+```
+Seu filho passa horas relendo o caderno e mesmo assim esquece na prova? Pode ser o jeito de estudar.
+
+Reler dá a sensação de que o conteúdo ficou, porque o texto fica familiar. Fazer questão obriga a buscar a resposta na cabeça, e é esse esforço que fixa. O erro ainda mostra o que precisa de revisão.
+
+Uma ajuda simples em casa: em vez de perguntar "estudou hoje?", pergunte "quantas questões você fez?".
+
+No Calourando são 6.786 questões oficiais do ENEM, todas com comentário. O plano grátis tem 15 questões novas por dia.
+
+Aí em casa, o estudo é mais de ler ou de fazer exercício?
+
+https://calourando.com.br
 ```
 
 ## sáb 19/12 12:00 · Instagram · IG4 Onde cai a Matemática
@@ -108,6 +148,24 @@ Qual matéria você mais estuda com flashcard? Comente.
 Os flashcards do Calourando estão em todos os planos, inclusive no grátis: calourando.com.br (o link também está na bio).
 
 #enem #enem2027 #flashcards #dicasdeestudo #estudos
+```
+
+## dom 20/12 19:00 · Facebook · F9 Flashcard em família
+
+**Status:** pronto
+
+<img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/01.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/02.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/03.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/04.png" width="120"> <img src="../../semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/05.png" width="120">
+
+```
+Flashcard é um jeito fácil de a família ajudar no estudo, desde que o cartão seja bem feito.
+
+Três regras: uma pergunta por cartão, perguntas que obrigam a lembrar (nada de sim ou não) e resposta com as palavras do próprio estudante. Com o cartão assim, qualquer pessoa da casa consegue tomar a lição em 10 minutos, sem precisar saber a matéria.
+
+No Calourando os flashcards estão em todos os planos, inclusive no grátis, e cada cartão volta no dia certo de revisar.
+
+Alguém aí em casa já ajudou a estudar com perguntas e respostas?
+
+https://calourando.com.br
 ```
 
 ## seg 21/12 12:00 · Instagram · IG6 Repertório: o que conta

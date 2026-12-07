@@ -24,6 +24,26 @@ Treine porcentagem com questões oficiais em calourando.com.br (o link também e
 #enem #enem2027 #matematicaenem #porcentagem #vestibular
 ```
 
+## qua 23/12 19:00 · Facebook · F10 Ache o erro em família
+
+**Status:** pronto
+
+<img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png" width="120">
+
+```
+Desafio para a família antes do Natal: ache o erro nesta conta.
+
+Uma camiseta de R$ 80 subiu 25% e depois teve 25% de desconto. Um aluno resolveu em 4 linhas, e uma delas está errada. Responda nos comentários o número da linha antes de ver a resposta no 4º slide.
+
+Aumento seguido de desconto cai muito no ENEM, e também na vida, em promoção de loja.
+
+No Calourando dá para treinar porcentagem com questões oficiais, todas com comentário.
+
+Qual linha tem o erro: 1, 2, 3 ou 4?
+
+https://calourando.com.br
+```
+
 ## qui 24/12 12:00 · Instagram · IG2 Glossário do ENEM
 
 **Status:** pronto
@@ -60,6 +80,22 @@ Qual é a comida que não pode faltar no seu Natal? Comente.
 calourando.com.br (o link também está na bio).
 
 #natal #enem2027 #vestibulando
+```
+
+## sex 25/12 19:00 · Facebook · F11 Feliz Natal
+
+**Status:** pronto
+
+<img src="../../semanas/2026-12-23_semana-04/instagram/dia-3-feliz-natal/01.png" width="120">
+
+```
+Feliz Natal da equipe Calourando para você e a sua família.
+
+Para quem está se preparando para o ENEM, hoje é dia de descanso. Descansar também faz parte do estudo: amanhã a gente continua, no ritmo de cada um.
+
+Qual é o prato que não pode faltar no Natal aí de casa?
+
+https://calourando.com.br
 ```
 
 ## sáb 26/12 12:00 · Instagram · IG4 ProUni ou FIES?
@@ -104,6 +140,28 @@ Quer começar por aqui? Responda a primeira nos comentários.
 O plano de estudos do Calourando organiza a sua semana: calourando.com.br (o link também está na bio).
 
 #enem2027 #metas2027 #estudos #vestibular
+```
+
+## dom 27/12 19:00 · Facebook · F12 ProUni ou FIES
+
+**Status:** pronto
+
+<img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/04.png" width="120">
+
+```
+ProUni e FIES usam a nota do ENEM, mas um é bolsa e o outro é empréstimo. Antes de decidir a faculdade, vale entender a diferença.
+
+ProUni: bolsa integral ou parcial em faculdade particular, que não se paga depois. A renda por pessoa da família vai até 1,5 salário mínimo para a bolsa integral e até 3 para a parcial.
+FIES: financiamento da mensalidade, pago depois da formatura. A renda por pessoa vai até 3 salários mínimos.
+Nos dois, o estudante precisa de média de 450 pontos no ENEM e redação acima de zero.
+
+As regras podem mudar a cada edital, então confira sempre no site oficial: https://acessounico.mec.gov.br
+
+No Calourando dá para buscar faculdades particulares com alunos do ProUni e do FIES, com dados do Censo do Inep.
+
+A família já conversou sobre faculdade pública ou particular?
+
+https://calourando.com.br
 ```
 
 ## seg 28/12 12:00 · Instagram · IG6 Pesos no Sisu

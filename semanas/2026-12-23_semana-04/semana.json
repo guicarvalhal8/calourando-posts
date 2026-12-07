@@ -20,6 +20,21 @@
       "buffer_id": null
     },
     {
+      "id": "F10",
+      "rede": "facebook",
+      "data": "2026-12-23T19:00:00-03:00",
+      "titulo": "Ache o erro em família",
+      "texto": "semanas/2026-12-23_semana-04/facebook/F10-ache-o-erro.txt",
+      "imagens": [
+        "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/01.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/02.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/03.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png"
+      ],
+      "status": "pronto"
+    },
+    {
       "id": "IG2",
       "rede": "instagram",
       "data": "2026-12-24T12:00:00-03:00",
@@ -42,6 +57,17 @@
       ],
       "status": "pronto",
       "buffer_id": null
+    },
+    {
+      "id": "F11",
+      "rede": "facebook",
+      "data": "2026-12-25T19:00:00-03:00",
+      "titulo": "Feliz Natal",
+      "texto": "semanas/2026-12-23_semana-04/facebook/F11-feliz-natal.txt",
+      "imagens": [
+        "semanas/2026-12-23_semana-04/instagram/dia-3-feliz-natal/01.png"
+      ],
+      "status": "pronto"
     },
     {
       "id": "IG4",
@@ -73,6 +99,20 @@
       ],
       "status": "pronto",
       "buffer_id": null
+    },
+    {
+      "id": "F12",
+      "rede": "facebook",
+      "data": "2026-12-27T19:00:00-03:00",
+      "titulo": "ProUni ou FIES",
+      "texto": "semanas/2026-12-23_semana-04/facebook/F12-prouni-ou-fies.txt",
+      "imagens": [
+        "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/01.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/02.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/03.png",
+        "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/04.png"
+      ],
+      "status": "pronto"
     },
     {
       "id": "IG6",

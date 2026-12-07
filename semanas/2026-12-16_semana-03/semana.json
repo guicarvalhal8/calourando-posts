@@ -20,6 +20,21 @@
       "buffer_id": null
     },
     {
+      "id": "F7",
+      "rede": "facebook",
+      "data": "2026-12-16T19:00:00-03:00",
+      "titulo": "Como é a prova, para pais",
+      "texto": "semanas/2026-12-16_semana-03/facebook/F7-como-e-a-prova.txt",
+      "imagens": [
+        "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/01.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/02.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/03.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/04.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/05.png"
+      ],
+      "status": "pronto"
+    },
+    {
       "id": "IG2",
       "rede": "instagram",
       "data": "2026-12-17T12:00:00-03:00",
@@ -51,6 +66,20 @@
       "buffer_id": null
     },
     {
+      "id": "F8",
+      "rede": "facebook",
+      "data": "2026-12-18T19:00:00-03:00",
+      "titulo": "Reler ou fazer questão",
+      "texto": "semanas/2026-12-16_semana-03/facebook/F8-reler-ou-fazer-questao.txt",
+      "imagens": [
+        "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/01.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/02.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/03.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/04.png"
+      ],
+      "status": "pronto"
+    },
+    {
       "id": "IG4",
       "rede": "instagram",
       "data": "2026-12-19T12:00:00-03:00",
@@ -80,6 +109,21 @@
       ],
       "status": "pronto",
       "buffer_id": null
+    },
+    {
+      "id": "F9",
+      "rede": "facebook",
+      "data": "2026-12-20T19:00:00-03:00",
+      "titulo": "Flashcard em família",
+      "texto": "semanas/2026-12-16_semana-03/facebook/F9-flashcard-em-familia.txt",
+      "imagens": [
+        "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/01.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/02.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/03.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/04.png",
+        "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/05.png"
+      ],
+      "status": "pronto"
     },
     {
       "id": "IG6",
