@@ -15,8 +15,8 @@
         "semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/03.png",
         "semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/04.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b2147a967c669f021e71b8e"
     },
     {
       "id": "IG2",
@@ -30,8 +30,8 @@
         "semanas/2027-01-05_semana-05/instagram/dia-2-esqueleto-da-redacao/03.png",
         "semanas/2027-01-05_semana-05/instagram/dia-2-esqueleto-da-redacao/04.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b2147e418da75b414dac95b"
     },
     {
       "id": "IG3",
@@ -46,8 +46,8 @@
         "semanas/2027-01-05_semana-05/instagram/dia-3-grafico-pegadinha/04.png",
         "semanas/2027-01-05_semana-05/instagram/dia-3-grafico-pegadinha/05.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b2147e7994ccb7881791d5d"
     },
     {
       "id": "IG4",
@@ -58,8 +58,8 @@
       "imagens": [
         "semanas/2027-01-05_semana-05/instagram/dia-4-enquete-area/01.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b2147fc994ccb7881793644"
     },
     {
       "id": "IG5",
@@ -73,8 +73,8 @@
         "semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/03.png",
         "semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/04.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b214802183f2a68c448b07d"
     },
     {
       "id": "IG6",
@@ -90,8 +90,8 @@
         "semanas/2027-01-05_semana-05/instagram/dia-6-regra-de-tres/05.png",
         "semanas/2027-01-05_semana-05/instagram/dia-6-regra-de-tres/06.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b214814994ccb7881794cfd"
     },
     {
       "id": "IG7",
@@ -102,8 +102,8 @@
       "imagens": [
         "semanas/2027-01-05_semana-05/instagram/dia-7-trilha-comecar/01.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b2148316c5820fefbec09cb"
     },
     {
       "id": "F13",
@@ -117,8 +117,8 @@
         "semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/03.png",
         "semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/04.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b2147e2994ccb788179188a"
     },
     {
       "id": "F14",
@@ -132,8 +132,8 @@
         "semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/03.png",
         "semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/04.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b214809183f2a68c448b5b3"
     },
     {
       "id": "F15",
@@ -144,8 +144,8 @@
       "imagens": [
         "semanas/2027-01-05_semana-05/instagram/dia-7-trilha-comecar/01.png"
       ],
-      "status": "pronto",
-      "buffer_id": null
+      "status": "rascunho",
+      "buffer_id": "6b21483636545ace93cb77d9"
     }
   ]
 }

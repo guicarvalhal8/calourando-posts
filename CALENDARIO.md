@@ -4,7 +4,7 @@ Gerado por `scripts/calendario.py` a partir dos `semana.json`. Não edite à mã
 
 Status: **pronto** = Pronto, fora do Buffer · **rascunho** = Rascunho no Buffer · **agendado** = Agendado no Buffer · **publicado** = Publicado · **bloqueado** = Bloqueado
 
-Resumo: 20 agendado, 4 bloqueado, 10 pronto, 1 publicado, 19 rascunho.
+Resumo: 20 agendado, 4 bloqueado, 1 publicado, 29 rascunho.
 
 ## Semana 01 · 02/12 a 08/12
 
@@ -84,13 +84,13 @@ Pasta: [`semanas/2027-01-05_semana-05`](semanas/2027-01-05_semana-05/README.md)
 
 | Data | Hora | Rede | Post | Status | Texto |
 |---|---|---|---|---|---|
-| ter 05/01 | 12:00 | Instagram | IG1 · Monte a sua semana de estudos | pronto | [abrir](semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/legenda.txt) |
-| ter 05/01 | 19:00 | Facebook | F13 · Semana de estudos, para pais | pronto | [abrir](semanas/2027-01-05_semana-05/facebook/F13-semana-de-estudos.txt) |
-| qua 06/01 | 12:00 | Instagram | IG2 · O esqueleto da redação | pronto | [abrir](semanas/2027-01-05_semana-05/instagram/dia-2-esqueleto-da-redacao/legenda.txt) |
-| qui 07/01 | 12:00 | Instagram | IG3 · Gráfico com pegadinha | pronto | [abrir](semanas/2027-01-05_semana-05/instagram/dia-3-grafico-pegadinha/legenda.txt) |
-| sex 08/01 | 12:00 | Instagram | IG4 · Enquete: por qual área começar | pronto | [abrir](semanas/2027-01-05_semana-05/instagram/dia-4-enquete-area/legenda.txt) |
-| sáb 09/01 | 12:00 | Instagram | IG5 · Dormir também é estudar | pronto | [abrir](semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/legenda.txt) |
-| sáb 09/01 | 19:00 | Facebook | F14 · Sono e estudo | pronto | [abrir](semanas/2027-01-05_semana-05/facebook/F14-sono-e-estudo.txt) |
-| dom 10/01 | 12:00 | Instagram | IG6 · Regra de três | pronto | [abrir](semanas/2027-01-05_semana-05/instagram/dia-6-regra-de-tres/legenda.txt) |
-| seg 11/01 | 12:00 | Instagram | IG7 · Primeira vez no ENEM? Comece por aqui | pronto | [abrir](semanas/2027-01-05_semana-05/instagram/dia-7-trilha-comecar/legenda.txt) |
-| seg 11/01 | 19:00 | Facebook | F15 · Primeira vez no ENEM | pronto | [abrir](semanas/2027-01-05_semana-05/facebook/F15-primeira-vez-no-enem.txt) |
+| ter 05/01 | 12:00 | Instagram | IG1 · Monte a sua semana de estudos | rascunho | [abrir](semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/legenda.txt) |
+| ter 05/01 | 19:00 | Facebook | F13 · Semana de estudos, para pais | rascunho | [abrir](semanas/2027-01-05_semana-05/facebook/F13-semana-de-estudos.txt) |
+| qua 06/01 | 12:00 | Instagram | IG2 · O esqueleto da redação | rascunho | [abrir](semanas/2027-01-05_semana-05/instagram/dia-2-esqueleto-da-redacao/legenda.txt) |
+| qui 07/01 | 12:00 | Instagram | IG3 · Gráfico com pegadinha | rascunho | [abrir](semanas/2027-01-05_semana-05/instagram/dia-3-grafico-pegadinha/legenda.txt) |
+| sex 08/01 | 12:00 | Instagram | IG4 · Enquete: por qual área começar | rascunho | [abrir](semanas/2027-01-05_semana-05/instagram/dia-4-enquete-area/legenda.txt) |
+| sáb 09/01 | 12:00 | Instagram | IG5 · Dormir também é estudar | rascunho | [abrir](semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/legenda.txt) |
+| sáb 09/01 | 19:00 | Facebook | F14 · Sono e estudo | rascunho | [abrir](semanas/2027-01-05_semana-05/facebook/F14-sono-e-estudo.txt) |
+| dom 10/01 | 12:00 | Instagram | IG6 · Regra de três | rascunho | [abrir](semanas/2027-01-05_semana-05/instagram/dia-6-regra-de-tres/legenda.txt) |
+| seg 11/01 | 12:00 | Instagram | IG7 · Primeira vez no ENEM? Comece por aqui | rascunho | [abrir](semanas/2027-01-05_semana-05/instagram/dia-7-trilha-comecar/legenda.txt) |
+| seg 11/01 | 19:00 | Facebook | F15 · Primeira vez no ENEM | rascunho | [abrir](semanas/2027-01-05_semana-05/facebook/F15-primeira-vez-no-enem.txt) |

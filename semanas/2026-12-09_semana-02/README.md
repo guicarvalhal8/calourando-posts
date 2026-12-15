@@ -93,7 +93,7 @@ Faça um simulado com nota estimada pela TRI em calourando.com.br (o link també
 ```
 Uma questão do ENEM 2023 para testar em família: dá para acertar só lendo com calma.
 
-Ela fala de panela de ferro, feijão e crianças pálidas. Responda nos comentários antes de ver o gabarito no último slide: A, B, C, D ou E.
+Ela fala de panela de ferro, feijão e crianças pálidas. Responda nos comentários antes de ver o gabarito no 4º slide: A, B, C, D ou E.
 
 Mais 6.786 questões oficiais, todas com comentário: https://calourando.com.br
 ```

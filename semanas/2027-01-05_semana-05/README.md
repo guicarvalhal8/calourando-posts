@@ -6,7 +6,7 @@ Plano do Instagram (por que cada tema, fontes das afirmações): [PLANO-INSTAGRA
 
 ## ter 05/01 12:00 · Instagram · IG1 Monte a sua semana de estudos
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b2147a967c669f021e71b8e`)
 
 <img src="../../semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/01.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/02.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/03.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/04.png" width="120">
 
@@ -24,7 +24,7 @@ O plano de estudos do Calourando monta a sua semana e mostra no calendário: cal
 
 ## ter 05/01 19:00 · Facebook · F13 Semana de estudos, para pais
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b2147e2994ccb788179188a`)
 
 <img src="../../semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/01.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/02.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/03.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-1-semana-de-estudos/04.png" width="120">
 
@@ -44,7 +44,7 @@ https://calourando.com.br
 
 ## qua 06/01 12:00 · Instagram · IG2 O esqueleto da redação
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b2147e418da75b414dac95b`)
 
 <img src="../../semanas/2027-01-05_semana-05/instagram/dia-2-esqueleto-da-redacao/01.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-2-esqueleto-da-redacao/02.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-2-esqueleto-da-redacao/03.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-2-esqueleto-da-redacao/04.png" width="120">
 
@@ -66,7 +66,7 @@ Treine com temas no estilo do ENEM em calourando.com.br (o link também está na
 
 ## qui 07/01 12:00 · Instagram · IG3 Gráfico com pegadinha
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b2147e7994ccb7881791d5d`)
 
 <img src="../../semanas/2027-01-05_semana-05/instagram/dia-3-grafico-pegadinha/01.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-3-grafico-pegadinha/02.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-3-grafico-pegadinha/03.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-3-grafico-pegadinha/04.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-3-grafico-pegadinha/05.png" width="120">
 
@@ -86,7 +86,7 @@ Treine leitura de gráficos com questões oficiais em calourando.com.br (o link 
 
 ## sex 08/01 12:00 · Instagram · IG4 Enquete: por qual área começar
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b2147fc994ccb7881793644`)
 
 <img src="../../semanas/2027-01-05_semana-05/instagram/dia-4-enquete-area/01.png" width="120">
 
@@ -107,7 +107,7 @@ No Calourando você treina as 4 áreas com questões oficiais do ENEM: calourand
 
 ## sáb 09/01 12:00 · Instagram · IG5 Dormir também é estudar
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b214802183f2a68c448b07d`)
 
 <img src="../../semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/01.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/02.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/03.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/04.png" width="120">
 
@@ -127,7 +127,7 @@ No Calourando também tem uma área de bem-estar, com exercício de respiração
 
 ## sáb 09/01 19:00 · Facebook · F14 Sono e estudo
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b214809183f2a68c448b5b3`)
 
 <img src="../../semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/01.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/02.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/03.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-5-sono-e-estudo/04.png" width="120">
 
@@ -145,7 +145,7 @@ https://calourando.com.br
 
 ## dom 10/01 12:00 · Instagram · IG6 Regra de três
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b214814994ccb7881794cfd`)
 
 <img src="../../semanas/2027-01-05_semana-05/instagram/dia-6-regra-de-tres/01.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-6-regra-de-tres/02.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-6-regra-de-tres/03.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-6-regra-de-tres/04.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-6-regra-de-tres/05.png" width="120"> <img src="../../semanas/2027-01-05_semana-05/instagram/dia-6-regra-de-tres/06.png" width="120">
 
@@ -165,7 +165,7 @@ Treine Matemática por assunto em calourando.com.br (o link também está na bio
 
 ## seg 11/01 12:00 · Instagram · IG7 Primeira vez no ENEM? Comece por aqui
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b2148316c5820fefbec09cb`)
 
 <img src="../../semanas/2027-01-05_semana-05/instagram/dia-7-trilha-comecar/01.png" width="120">
 
@@ -186,7 +186,7 @@ Comece grátis em calourando.com.br (o link também está na bio).
 
 ## seg 11/01 19:00 · Facebook · F15 Primeira vez no ENEM
 
-**Status:** pronto
+**Status:** rascunho (Buffer `6b21483636545ace93cb77d9`)
 
 <img src="../../semanas/2027-01-05_semana-05/instagram/dia-7-trilha-comecar/01.png" width="120">
 
