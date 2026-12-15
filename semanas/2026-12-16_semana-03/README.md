@@ -4,7 +4,7 @@ Gerado por `scripts/calendario.py`. Para mudar data ou status, edite o `semana.j
 
 Plano do Instagram (por que cada tema, fontes das afirmações): [PLANO-INSTAGRAM.md](PLANO-INSTAGRAM.md)
 
-## ter 22/12 12:00 · Instagram · IG1 Como é a prova, dia por dia
+## seg 21/12 12:00 · Instagram · IG1 Como é a prova, dia por dia
 
 **Status:** rascunho (Buffer `6b160f4733eb5c4cdc5e4526`)
 
@@ -25,7 +25,7 @@ Treine as 4 áreas e a redação em calourando.com.br (o link também está na b
 #enem #enem2027 #vestibular #estudos
 ```
 
-## ter 22/12 19:00 · Facebook · F7 Como é a prova, para pais
+## seg 21/12 19:00 · Facebook · F7 Como é a prova, para pais
 
 **Status:** rascunho (Buffer `6b160f47c54b0ff2c971bd06`)
 
@@ -45,7 +45,7 @@ Em que ano o estudante aí de casa faz o ENEM?
 https://calourando.com.br
 ```
 
-## qua 23/12 12:00 · Instagram · IG2 Reler ou fazer questão?
+## ter 22/12 12:00 · Instagram · IG2 Reler ou fazer questão?
 
 **Status:** rascunho (Buffer `6b160f48e32eb2caf201894c`)
 
@@ -65,7 +65,7 @@ São 6.786 questões oficiais com comentário em calourando.com.br (o link tamb�
 #enem #enem2027 #dicasdeestudo #estudos #vestibular
 ```
 
-## qua 23/12 19:00 · Facebook · F8 Reler ou fazer questão
+## ter 22/12 19:00 · Facebook · F8 Reler ou fazer questão
 
 **Status:** rascunho (Buffer `6b160f49e32eb2caf2018983`)
 
@@ -85,7 +85,7 @@ Aí em casa, o estudo é mais de ler ou de fazer exercício?
 https://calourando.com.br
 ```
 
-## qui 24/12 12:00 · Instagram · IG3 Tempo por questão
+## qua 23/12 12:00 · Instagram · IG3 Tempo por questão
 
 **Status:** rascunho (Buffer `6b160f48214dac02092962ab`)
 
@@ -106,7 +106,7 @@ Os simulados do Calourando têm cronômetro: calourando.com.br (o link também e
 #enem #enem2027 #simulado #dicasenem #estudos
 ```
 
-## sáb 26/12 12:00 · Instagram · IG4 Onde cai a Matemática
+## qui 24/12 12:00 · Instagram · IG4 Onde cai a Matemática
 
 **Status:** rascunho (Buffer `6b160f77c706e62d561d9c6e`)
 
@@ -128,7 +128,7 @@ Treine Matemática por assunto em calourando.com.br (o link também está na bio
 #enem #enem2027 #matematicaenem #matematica #vestibular
 ```
 
-## dom 27/12 12:00 · Instagram · IG5 Flashcard que funciona
+## sáb 26/12 12:00 · Instagram · IG5 Flashcard que funciona
 
 **Status:** rascunho (Buffer `6b160f781a952c2c383b0ac7`)
 
@@ -150,7 +150,7 @@ Os flashcards do Calourando estão em todos os planos, inclusive no grátis: cal
 #enem #enem2027 #flashcards #dicasdeestudo #estudos
 ```
 
-## dom 27/12 19:00 · Facebook · F9 Flashcard em família
+## sáb 26/12 19:00 · Facebook · F9 Flashcard em família
 
 **Status:** rascunho (Buffer `6b160f78214dac020929749a`)
 
@@ -168,7 +168,7 @@ Alguém aí em casa já ajudou a estudar com perguntas e respostas?
 https://calourando.com.br
 ```
 
-## seg 28/12 12:00 · Instagram · IG6 Repertório: o que conta
+## dom 27/12 12:00 · Instagram · IG6 Repertório: o que conta
 
 **Status:** rascunho (Buffer `6b160f79c706e62d561d9d1f`)
 
@@ -190,7 +190,7 @@ Tem repertórios por tema em calourando.com.br (o link também está na bio).
 #redacaoenem #enem #enem2027 #redacao #vestibular
 ```
 
-## ter 29/12 12:00 · Instagram · IG7 Bingo do vestibulando
+## seg 28/12 12:00 · Instagram · IG7 Bingo do vestibulando
 
 **Status:** rascunho (Buffer `6b160f7ac706e62d561d9d42`)
 

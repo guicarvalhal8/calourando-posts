@@ -4,7 +4,7 @@ Gerado por `scripts/calendario.py`. Para mudar data ou status, edite o `semana.j
 
 Plano do Instagram (por que cada tema, fontes das afirmações): [PLANO-INSTAGRAM.md](PLANO-INSTAGRAM.md)
 
-## dom 20/12 19:00 · Facebook · F10 Ache o erro em família
+## sáb 19/12 19:00 · Facebook · F10 Ache o erro em família
 
 **Status:** agendado (Buffer `6b160f9c1a952c2c383b1903`)
 
@@ -58,6 +58,26 @@ Qual é o prato que não pode faltar no Natal aí de casa?
 https://calourando.com.br
 ```
 
+## ter 29/12 12:00 · Instagram · IG1 Ache o erro: porcentagem
+
+**Status:** rascunho (Buffer `6b160f9bc54b0ff2c971e34e`)
+
+<img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png" width="120">
+
+```
+Esta conta parece certa. Não está. Você acha o erro?
+
+Uma camiseta custava R$ 80. Subiu 25% e depois teve 25% de desconto. A conta do aluno tem 4 linhas, e uma delas está errada.
+
+Arraste até o slide 3, comente o número da linha e só depois veja a resposta.
+
+Qual linha tem o erro? Comente 1, 2, 3 ou 4.
+
+Treine porcentagem com questões oficiais em calourando.com.br (o link também está na bio).
+
+#enem #enem2027 #matematicaenem #porcentagem #vestibular
+```
+
 ## qua 30/12 12:00 · Instagram · IG5 3 perguntas para fechar 2026
 
 **Status:** rascunho (Buffer `6b160fca1a952c2c383b39ae`)
@@ -80,24 +100,24 @@ O plano de estudos do Calourando organiza a sua semana: calourando.com.br (o lin
 #enem2027 #metas2027 #estudos #vestibular
 ```
 
-## qui 31/12 12:00 · Instagram · IG1 Ache o erro: porcentagem
+## qui 31/12 12:00 · Instagram · IG2 Glossário do ENEM
 
-**Status:** rascunho (Buffer `6b160f9bc54b0ff2c971e34e`)
+**Status:** rascunho (Buffer `6b160f9d33eb5c4cdc5e6d77`)
 
-<img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png" width="120">
+<img src="../../semanas/2026-12-23_semana-04/instagram/dia-2-glossario-enem/01.png" width="120">
 
 ```
-Esta conta parece certa. Não está. Você acha o erro?
+Inep, TRI, Sisu, ProUni, FIES. Você sabe o que cada um faz?
 
-Uma camiseta custava R$ 80. Subiu 25% e depois teve 25% de desconto. A conta do aluno tem 4 linhas, e uma delas está errada.
+Inep é o instituto do MEC que faz a prova. TRI é o cálculo da nota, que olha a coerência dos acertos. Sisu distribui as vagas das universidades públicas. ProUni dá bolsas em faculdades particulares, e o FIES financia a mensalidade. Treineiro é quem faz o ENEM só para treinar.
 
-Arraste até o slide 3, comente o número da linha e só depois veja a resposta.
+Salve para consultar quando alguém falar uma dessas siglas.
 
-Qual linha tem o erro? Comente 1, 2, 3 ou 4.
+Qual palavra do mundo do ENEM você nunca entendeu? Comente.
 
-Treine porcentagem com questões oficiais em calourando.com.br (o link também está na bio).
+Estude para o ENEM com questões oficiais em calourando.com.br (o link também está na bio).
 
-#enem #enem2027 #matematicaenem #porcentagem #vestibular
+#enem #enem2027 #sisu #prouni #vestibular
 ```
 
 ## sex 01/01 12:00 · Instagram · IG7 Complete a frase: 2027
@@ -120,27 +140,7 @@ Comece o ano com o Calourando: calourando.com.br (o link também está na bio).
 #enem2027 #metas2027 #anonovo #vestibular #estudos
 ```
 
-## sáb 02/01 12:00 · Instagram · IG2 Glossário do ENEM
-
-**Status:** rascunho (Buffer `6b160f9d33eb5c4cdc5e6d77`)
-
-<img src="../../semanas/2026-12-23_semana-04/instagram/dia-2-glossario-enem/01.png" width="120">
-
-```
-Inep, TRI, Sisu, ProUni, FIES. Você sabe o que cada um faz?
-
-Inep é o instituto do MEC que faz a prova. TRI é o cálculo da nota, que olha a coerência dos acertos. Sisu distribui as vagas das universidades públicas. ProUni dá bolsas em faculdades particulares, e o FIES financia a mensalidade. Treineiro é quem faz o ENEM só para treinar.
-
-Salve para consultar quando alguém falar uma dessas siglas.
-
-Qual palavra do mundo do ENEM você nunca entendeu? Comente.
-
-Estude para o ENEM com questões oficiais em calourando.com.br (o link também está na bio).
-
-#enem #enem2027 #sisu #prouni #vestibular
-```
-
-## dom 03/01 12:00 · Instagram · IG4 ProUni ou FIES?
+## sáb 02/01 12:00 · Instagram · IG4 ProUni ou FIES?
 
 **Status:** rascunho (Buffer `6b160fca214dac020929a9bf`)
 
@@ -162,7 +162,7 @@ No Calourando você busca faculdades com alunos do ProUni e do FIES: calourando.
 #prouni #fies #enem #enem2027 #faculdade
 ```
 
-## dom 03/01 19:00 · Facebook · F12 ProUni ou FIES
+## sáb 02/01 19:00 · Facebook · F12 ProUni ou FIES
 
 **Status:** rascunho (Buffer `6b160fcbc706e62d561dcc13`)
 
@@ -184,7 +184,7 @@ A família já conversou sobre faculdade pública ou particular?
 https://calourando.com.br
 ```
 
-## seg 04/01 12:00 · Instagram · IG6 Pesos no Sisu
+## dom 03/01 12:00 · Instagram · IG6 Pesos no Sisu
 
 **Status:** rascunho (Buffer `6b160fcbe32eb2caf201db28`)
 

@@ -6,7 +6,7 @@
     {
       "id": "IG1",
       "rede": "instagram",
-      "data": "2026-12-22T12:00:00-03:00",
+      "data": "2026-12-21T12:00:00-03:00",
       "titulo": "Como é a prova, dia por dia",
       "texto": "semanas/2026-12-16_semana-03/instagram/dia-1-dois-dias-de-prova/legenda.txt",
       "imagens": [
@@ -22,7 +22,7 @@
     {
       "id": "IG2",
       "rede": "instagram",
-      "data": "2026-12-23T12:00:00-03:00",
+      "data": "2026-12-22T12:00:00-03:00",
       "titulo": "Reler ou fazer questão?",
       "texto": "semanas/2026-12-16_semana-03/instagram/dia-2-reler-ou-fazer-questao/legenda.txt",
       "imagens": [
@@ -37,7 +37,7 @@
     {
       "id": "IG3",
       "rede": "instagram",
-      "data": "2026-12-24T12:00:00-03:00",
+      "data": "2026-12-23T12:00:00-03:00",
       "titulo": "Tempo por questão",
       "texto": "semanas/2026-12-16_semana-03/instagram/dia-3-tempo-por-questao/legenda.txt",
       "imagens": [
@@ -53,7 +53,7 @@
     {
       "id": "IG4",
       "rede": "instagram",
-      "data": "2026-12-26T12:00:00-03:00",
+      "data": "2026-12-24T12:00:00-03:00",
       "titulo": "Onde cai a Matemática",
       "texto": "semanas/2026-12-16_semana-03/instagram/dia-4-onde-cai-matematica/legenda.txt",
       "imagens": [
@@ -68,7 +68,7 @@
     {
       "id": "IG5",
       "rede": "instagram",
-      "data": "2026-12-27T12:00:00-03:00",
+      "data": "2026-12-26T12:00:00-03:00",
       "titulo": "Flashcard que funciona",
       "texto": "semanas/2026-12-16_semana-03/instagram/dia-5-flashcard-que-funciona/legenda.txt",
       "imagens": [
@@ -84,7 +84,7 @@
     {
       "id": "IG6",
       "rede": "instagram",
-      "data": "2026-12-28T12:00:00-03:00",
+      "data": "2026-12-27T12:00:00-03:00",
       "titulo": "Repertório: o que conta",
       "texto": "semanas/2026-12-16_semana-03/instagram/dia-6-repertorio-conta/legenda.txt",
       "imagens": [
@@ -100,7 +100,7 @@
     {
       "id": "IG7",
       "rede": "instagram",
-      "data": "2026-12-29T12:00:00-03:00",
+      "data": "2026-12-28T12:00:00-03:00",
       "titulo": "Bingo do vestibulando",
       "texto": "semanas/2026-12-16_semana-03/instagram/dia-7-bingo-do-vestibulando/legenda.txt",
       "imagens": [
@@ -112,7 +112,7 @@
     {
       "id": "F7",
       "rede": "facebook",
-      "data": "2026-12-22T19:00:00-03:00",
+      "data": "2026-12-21T19:00:00-03:00",
       "titulo": "Como é a prova, para pais",
       "texto": "semanas/2026-12-16_semana-03/facebook/F7-como-e-a-prova.txt",
       "imagens": [
@@ -128,7 +128,7 @@
     {
       "id": "F8",
       "rede": "facebook",
-      "data": "2026-12-23T19:00:00-03:00",
+      "data": "2026-12-22T19:00:00-03:00",
       "titulo": "Reler ou fazer questão",
       "texto": "semanas/2026-12-16_semana-03/facebook/F8-reler-ou-fazer-questao.txt",
       "imagens": [
@@ -143,7 +143,7 @@
     {
       "id": "F9",
       "rede": "facebook",
-      "data": "2026-12-27T19:00:00-03:00",
+      "data": "2026-12-26T19:00:00-03:00",
       "titulo": "Flashcard em família",
       "texto": "semanas/2026-12-16_semana-03/facebook/F9-flashcard-em-familia.txt",
       "imagens": [

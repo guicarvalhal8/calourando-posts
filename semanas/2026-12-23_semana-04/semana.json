@@ -34,7 +34,7 @@
     {
       "id": "IG1",
       "rede": "instagram",
-      "data": "2026-12-31T12:00:00-03:00",
+      "data": "2026-12-29T12:00:00-03:00",
       "titulo": "Ache o erro: porcentagem",
       "texto": "semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/legenda.txt",
       "imagens": [
@@ -62,7 +62,7 @@
     {
       "id": "IG2",
       "rede": "instagram",
-      "data": "2027-01-02T12:00:00-03:00",
+      "data": "2026-12-31T12:00:00-03:00",
       "titulo": "Glossário do ENEM",
       "texto": "semanas/2026-12-23_semana-04/instagram/dia-2-glossario-enem/legenda.txt",
       "imagens": [
@@ -74,7 +74,7 @@
     {
       "id": "IG4",
       "rede": "instagram",
-      "data": "2027-01-03T12:00:00-03:00",
+      "data": "2027-01-02T12:00:00-03:00",
       "titulo": "ProUni ou FIES?",
       "texto": "semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/legenda.txt",
       "imagens": [
@@ -89,7 +89,7 @@
     {
       "id": "IG6",
       "rede": "instagram",
-      "data": "2027-01-04T12:00:00-03:00",
+      "data": "2027-01-03T12:00:00-03:00",
       "titulo": "Pesos no Sisu",
       "texto": "semanas/2026-12-23_semana-04/instagram/dia-6-pesos-no-sisu/legenda.txt",
       "imagens": [
@@ -105,7 +105,7 @@
     {
       "id": "F10",
       "rede": "facebook",
-      "data": "2026-12-20T19:00:00-03:00",
+      "data": "2026-12-19T19:00:00-03:00",
       "titulo": "Ache o erro em família",
       "texto": "semanas/2026-12-23_semana-04/facebook/F10-ache-o-erro.txt",
       "imagens": [
@@ -133,7 +133,7 @@
     {
       "id": "F12",
       "rede": "facebook",
-      "data": "2027-01-03T19:00:00-03:00",
+      "data": "2027-01-02T19:00:00-03:00",
       "titulo": "ProUni ou FIES",
       "texto": "semanas/2026-12-23_semana-04/facebook/F12-prouni-ou-fies.txt",
       "imagens": [

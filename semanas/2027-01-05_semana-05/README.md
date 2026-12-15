@@ -4,7 +4,7 @@ Gerado por `scripts/calendario.py`. Para mudar data ou status, edite o `semana.j
 
 Plano do Instagram (por que cada tema, fontes das afirmações): [PLANO-INSTAGRAM.md](PLANO-INSTAGRAM.md)
 
-## ter 05/01 12:00 · Instagram · IG1 Monte a sua semana de estudos
+## seg 04/01 12:00 · Instagram · IG1 Monte a sua semana de estudos
 
 **Status:** rascunho (Buffer `6b2147a967c669f021e71b8e`)
 
@@ -22,7 +22,7 @@ O plano de estudos do Calourando monta a sua semana e mostra no calendário: cal
 #enem #enem2027 #rotinadeestudos #planodeestudos #estudos
 ```
 
-## ter 05/01 19:00 · Facebook · F13 Semana de estudos, para pais
+## seg 04/01 19:00 · Facebook · F13 Semana de estudos, para pais
 
 **Status:** rascunho (Buffer `6b2147e2994ccb788179188a`)
 
@@ -42,7 +42,7 @@ Quantos dias por semana o estudante aí de casa consegue estudar?
 https://calourando.com.br
 ```
 
-## qua 06/01 12:00 · Instagram · IG2 O esqueleto da redação
+## ter 05/01 12:00 · Instagram · IG2 O esqueleto da redação
 
 **Status:** rascunho (Buffer `6b2147e418da75b414dac95b`)
 
@@ -64,7 +64,7 @@ Treine com temas no estilo do ENEM em calourando.com.br (o link também está na
 #redacaoenem #enem #enem2027 #redacao #vestibular
 ```
 
-## qui 07/01 12:00 · Instagram · IG3 Gráfico com pegadinha
+## qua 06/01 12:00 · Instagram · IG3 Gráfico com pegadinha
 
 **Status:** rascunho (Buffer `6b2147e7994ccb7881791d5d`)
 
@@ -84,7 +84,7 @@ Treine leitura de gráficos com questões oficiais em calourando.com.br (o link 
 #enem #enem2027 #matematicaenem #graficos #vestibular
 ```
 
-## sex 08/01 12:00 · Instagram · IG4 Enquete: por qual área começar
+## qui 07/01 12:00 · Instagram · IG4 Enquete: por qual área começar
 
 **Status:** rascunho (Buffer `6b2147fc994ccb7881793644`)
 
@@ -105,7 +105,7 @@ No Calourando você treina as 4 áreas com questões oficiais do ENEM: calourand
 #enem #enem2027 #vestibulando #estudos
 ```
 
-## sáb 09/01 12:00 · Instagram · IG5 Dormir também é estudar
+## sex 08/01 12:00 · Instagram · IG5 Dormir também é estudar
 
 **Status:** rascunho (Buffer `6b214802183f2a68c448b07d`)
 
@@ -125,7 +125,7 @@ No Calourando também tem uma área de bem-estar, com exercício de respiração
 #enem #enem2027 #sono #saudemental #estudos
 ```
 
-## sáb 09/01 19:00 · Facebook · F14 Sono e estudo
+## sex 08/01 19:00 · Facebook · F14 Sono e estudo
 
 **Status:** rascunho (Buffer `6b214809183f2a68c448b5b3`)
 
@@ -143,7 +143,7 @@ Que horas o estudante aí de casa costuma dormir?
 https://calourando.com.br
 ```
 
-## dom 10/01 12:00 · Instagram · IG6 Regra de três
+## sáb 09/01 12:00 · Instagram · IG6 Regra de três
 
 **Status:** rascunho (Buffer `6b214814994ccb7881794cfd`)
 
@@ -163,7 +163,7 @@ Treine Matemática por assunto em calourando.com.br (o link também está na bio
 #enem #enem2027 #matematicaenem #matematica #vestibular
 ```
 
-## seg 11/01 12:00 · Instagram · IG7 Primeira vez no ENEM? Comece por aqui
+## dom 10/01 12:00 · Instagram · IG7 Primeira vez no ENEM? Comece por aqui
 
 **Status:** rascunho (Buffer `6b2148316c5820fefbec09cb`)
 
@@ -184,7 +184,7 @@ Comece grátis em calourando.com.br (o link também está na bio).
 #enem #enem2027 #vestibulando #primeiravez #estudos
 ```
 
-## seg 11/01 19:00 · Facebook · F15 Primeira vez no ENEM
+## dom 10/01 19:00 · Facebook · F15 Primeira vez no ENEM
 
 **Status:** rascunho (Buffer `6b21483636545ace93cb77d9`)
 

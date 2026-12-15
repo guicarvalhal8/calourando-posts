@@ -22,7 +22,7 @@
     {
       "id": "IG2",
       "rede": "instagram",
-      "data": "2026-12-16T12:00:00-03:00",
+      "data": "2026-12-15T12:00:00-03:00",
       "titulo": "Mito ou verdade: TRI, chute e redação",
       "texto": "semanas/2026-12-09_semana-02/instagram/dia-2-mito-ou-verdade/legenda.txt",
       "imagens": [
@@ -39,7 +39,7 @@
     {
       "id": "IG3",
       "rede": "instagram",
-      "data": "2026-12-17T12:00:00-03:00",
+      "data": "2026-12-16T12:00:00-03:00",
       "titulo": "Rotina de 30 minutos",
       "texto": "semanas/2026-12-09_semana-02/instagram/dia-3-rotina-30-minutos/legenda.txt",
       "imagens": [
@@ -54,7 +54,7 @@
     {
       "id": "IG4",
       "rede": "instagram",
-      "data": "2026-12-18T12:00:00-03:00",
+      "data": "2026-12-17T12:00:00-03:00",
       "titulo": "Nota de corte do Sisu muda todo dia",
       "texto": "semanas/2026-12-09_semana-02/instagram/dia-4-nota-de-corte/legenda.txt",
       "imagens": [
@@ -66,7 +66,7 @@
     {
       "id": "IG5",
       "rede": "instagram",
-      "data": "2026-12-19T12:00:00-03:00",
+      "data": "2026-12-18T12:00:00-03:00",
       "titulo": "Redação: as 5 competências",
       "texto": "semanas/2026-12-09_semana-02/instagram/dia-5-redacao-competencias/legenda.txt",
       "imagens": [
@@ -84,7 +84,7 @@
     {
       "id": "IG6",
       "rede": "instagram",
-      "data": "2026-12-20T12:00:00-03:00",
+      "data": "2026-12-19T12:00:00-03:00",
       "titulo": "5 palavras do enunciado",
       "texto": "semanas/2026-12-09_semana-02/instagram/dia-6-palavras-do-enunciado/legenda.txt",
       "imagens": [
@@ -96,7 +96,7 @@
     {
       "id": "IG7",
       "rede": "instagram",
-      "data": "2026-12-21T12:00:00-03:00",
+      "data": "2026-12-20T12:00:00-03:00",
       "titulo": "Tudo o que vem dentro do app",
       "texto": "semanas/2026-12-09_semana-02/instagram/dia-7-tudo-que-vem-dentro/legenda.txt",
       "imagens": [
@@ -112,7 +112,7 @@
     {
       "id": "F4",
       "rede": "facebook",
-      "data": "2026-12-16T19:00:00-03:00",
+      "data": "2026-12-15T19:00:00-03:00",
       "titulo": "Quiz em família",
       "texto": "semanas/2026-12-09_semana-02/facebook/F4-quiz-em-familia.txt",
       "imagens": [
@@ -128,7 +128,7 @@
     {
       "id": "F5",
       "rede": "facebook",
-      "data": "2026-12-17T19:00:00-03:00",
+      "data": "2026-12-16T19:00:00-03:00",
       "titulo": "Rotina de 30 minutos",
       "texto": "semanas/2026-12-09_semana-02/facebook/F5-rotina-30-minutos.txt",
       "imagens": [
@@ -143,7 +143,7 @@
     {
       "id": "F6",
       "rede": "facebook",
-      "data": "2026-12-18T19:00:00-03:00",
+      "data": "2026-12-17T19:00:00-03:00",
       "titulo": "Nota de corte do Sisu",
       "texto": "semanas/2026-12-09_semana-02/facebook/F6-nota-de-corte-sisu.txt",
       "imagens": [

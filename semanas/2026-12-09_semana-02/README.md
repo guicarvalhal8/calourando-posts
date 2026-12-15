@@ -66,7 +66,7 @@ https://calourando.com.br
 #edtech #educação #enem
 ```
 
-## qua 16/12 12:00 · Instagram · IG2 Mito ou verdade: TRI, chute e redação
+## ter 15/12 12:00 · Instagram · IG2 Mito ou verdade: TRI, chute e redação
 
 **Status:** agendado (Buffer `6b107d39163497a811d89d7e`)
 
@@ -84,7 +84,7 @@ Faça um simulado com nota estimada pela TRI em calourando.com.br (o link també
 #enem #enem2027 #tri #notaenem #vestibular
 ```
 
-## qua 16/12 19:00 · Facebook · F4 Quiz em família
+## ter 15/12 19:00 · Facebook · F4 Quiz em família
 
 **Status:** agendado (Buffer `6b107d3847f2388f264195cc`)
 
@@ -98,7 +98,7 @@ Ela fala de panela de ferro, feijão e crianças pálidas. Responda nos comentá
 Mais 6.786 questões oficiais, todas com comentário: https://calourando.com.br
 ```
 
-## qui 17/12 12:00 · Instagram · IG3 Rotina de 30 minutos
+## qua 16/12 12:00 · Instagram · IG3 Rotina de 30 minutos
 
 **Status:** agendado (Buffer `6b107d3a163497a811d89e00`)
 
@@ -116,7 +116,7 @@ Comece grátis em calourando.com.br (o link também está na bio).
 #enem #enem2027 #rotinadeestudos #estudos
 ```
 
-## qui 17/12 19:00 · Facebook · F5 Rotina de 30 minutos
+## qua 16/12 19:00 · Facebook · F5 Rotina de 30 minutos
 
 **Status:** agendado (Buffer `6b107d3a47e8bd84c2727dd8`)
 
@@ -134,7 +134,7 @@ Em que horário sobram 30 minutos na rotina aí de casa?
 https://calourando.com.br
 ```
 
-## sex 18/12 12:00 · Instagram · IG4 Nota de corte do Sisu muda todo dia
+## qui 17/12 12:00 · Instagram · IG4 Nota de corte do Sisu muda todo dia
 
 **Status:** agendado (Buffer `6b107d3a163497a811d89e4e`)
 
@@ -152,7 +152,7 @@ No Calourando tem calculadora do Sisu com as notas de corte reais: calourando.co
 #sisu #enem #enem2027 #notadecorte #vestibular
 ```
 
-## sex 18/12 19:00 · Facebook · F6 Nota de corte do Sisu
+## qui 17/12 19:00 · Facebook · F6 Nota de corte do Sisu
 
 **Status:** agendado (Buffer `6b107d3b06e10dd98ff77bad`)
 
@@ -170,7 +170,7 @@ Qual curso e qual universidade estão nos planos aí?
 https://calourando.com.br
 ```
 
-## sáb 19/12 12:00 · Instagram · IG5 Redação: as 5 competências
+## sex 18/12 12:00 · Instagram · IG5 Redação: as 5 competências
 
 **Status:** agendado (Buffer `6b107d3b47e8bd84c2727ebc`)
 
@@ -188,7 +188,7 @@ Nos planos Revisão e Gabarito do Calourando, a correção por IA avalia cada co
 #redacaoenem #enem #enem2027 #redacao #vestibular
 ```
 
-## dom 20/12 12:00 · Instagram · IG6 5 palavras do enunciado
+## sáb 19/12 12:00 · Instagram · IG6 5 palavras do enunciado
 
 **Status:** agendado (Buffer `6b107d3c47f2388f26419708`)
 
@@ -206,7 +206,7 @@ Treine leitura de enunciado com questões oficiais em calourando.com.br (o link 
 #enem #enem2027 #dicasenem #estudos #vestibular
 ```
 
-## seg 21/12 12:00 · Instagram · IG7 Tudo o que vem dentro do app
+## dom 20/12 12:00 · Instagram · IG7 Tudo o que vem dentro do app
 
 **Status:** agendado (Buffer `6b107d3c47f2388f26419741`)
 
