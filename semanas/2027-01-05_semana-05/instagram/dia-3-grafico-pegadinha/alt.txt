@@ -1,0 +1,5 @@
+Fundo escuro com "Este gráfico quer te enganar." e "3 coisas para olhar antes de responder."
+Gráfico A, "As vendas dobraram?": barras de 2025 com 50 e de 2026 com 55, com o eixo começando em 45; a barra de 2026 parece o dobro. Texto: o eixo começa em 45, e não em zero.
+Gráfico B, os mesmos números com o eixo no zero: as barras de 50 e 55 ficam quase iguais. Texto: de 50 para 55, a alta foi de 10%.
+Lista "Antes de responder, olhe": onde o eixo começa; a unidade, mil, milhão ou %; o título, a legenda e o período.
+Fechamento: "Gráfico cai nas 4 áreas." Treine leitura de gráficos e tabelas com questões oficiais do ENEM no Calourando.

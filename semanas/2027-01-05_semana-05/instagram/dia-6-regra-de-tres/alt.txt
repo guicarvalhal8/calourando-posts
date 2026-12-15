@@ -1,0 +1,6 @@
+Fundo escuro com "Regra de três sem decorar fórmula." e "Uma pergunta resolve: quando um sobe, o outro sobe ou desce?"
+Os dois sobem juntos: 3 kg de feijão custam R$ 12; quanto custam 5 kg? Passos: 1 kg custa 12 ÷ 3 = R$ 4; 5 kg custam 5 × 4. Resposta: R$ 20.
+Um sobe, o outro desce: 6 pedreiros fazem um muro em 10 dias; em quantos dias 12 pedreiros fazem? Passos: o dobro de gente; leva a metade do tempo, 10 ÷ 2. Resposta: 5 dias.
+Fundo amarelo, "Sua vez.": 4 torneiras iguais enchem uma caixa d'água em 6 horas; em quanto tempo 3 torneiras enchem? Comente a sua resposta antes de arrastar.
+Resposta: 8 horas. Menos torneiras, mais tempo: 4 torneiras × 6 horas = 24 horas de uma torneira só; divididas por 3 torneiras, dão 8 horas.
+Fechamento: "Proporção cai muito." No Calourando você treina Matemática por assunto, com questões oficiais e comentário em todas.
