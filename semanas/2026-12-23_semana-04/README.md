@@ -4,29 +4,9 @@ Gerado por `scripts/calendario.py`. Para mudar data ou status, edite o `semana.j
 
 Plano do Instagram (por que cada tema, fontes das afirmações): [PLANO-INSTAGRAM.md](PLANO-INSTAGRAM.md)
 
-## qua 23/12 12:00 · Instagram · IG1 Ache o erro: porcentagem
+## dom 20/12 19:00 · Facebook · F10 Ache o erro em família
 
-**Status:** rascunho (Buffer `6b160f9bc54b0ff2c971e34e`)
-
-<img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png" width="120">
-
-```
-Esta conta parece certa. Não está. Você acha o erro?
-
-Uma camiseta custava R$ 80. Subiu 25% e depois teve 25% de desconto. A conta do aluno tem 4 linhas, e uma delas está errada.
-
-Arraste até o slide 3, comente o número da linha e só depois veja a resposta.
-
-Qual linha tem o erro? Comente 1, 2, 3 ou 4.
-
-Treine porcentagem com questões oficiais em calourando.com.br (o link também está na bio).
-
-#enem #enem2027 #matematicaenem #porcentagem #vestibular
-```
-
-## qua 23/12 19:00 · Facebook · F10 Ache o erro em família
-
-**Status:** rascunho (Buffer `6b160f9c1a952c2c383b1903`)
+**Status:** agendado (Buffer `6b160f9c1a952c2c383b1903`)
 
 <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png" width="120">
 
@@ -42,26 +22,6 @@ No Calourando dá para treinar porcentagem com questões oficiais, todas com com
 Qual linha tem o erro: 1, 2, 3 ou 4?
 
 https://calourando.com.br
-```
-
-## qui 24/12 12:00 · Instagram · IG2 Glossário do ENEM
-
-**Status:** rascunho (Buffer `6b160f9d33eb5c4cdc5e6d77`)
-
-<img src="../../semanas/2026-12-23_semana-04/instagram/dia-2-glossario-enem/01.png" width="120">
-
-```
-Inep, TRI, Sisu, ProUni, FIES. Você sabe o que cada um faz?
-
-Inep é o instituto do MEC que faz a prova. TRI é o cálculo da nota, que olha a coerência dos acertos. Sisu distribui as vagas das universidades públicas. ProUni dá bolsas em faculdades particulares, e o FIES financia a mensalidade. Treineiro é quem faz o ENEM só para treinar.
-
-Salve para consultar quando alguém falar uma dessas siglas.
-
-Qual palavra do mundo do ENEM você nunca entendeu? Comente.
-
-Estude para o ENEM com questões oficiais em calourando.com.br (o link também está na bio).
-
-#enem #enem2027 #sisu #prouni #vestibular
 ```
 
 ## sex 25/12 12:00 · Instagram · IG3 Feliz Natal
@@ -98,29 +58,7 @@ Qual é o prato que não pode faltar no Natal aí de casa?
 https://calourando.com.br
 ```
 
-## sáb 26/12 12:00 · Instagram · IG4 ProUni ou FIES?
-
-**Status:** rascunho (Buffer `6b160fca214dac020929a9bf`)
-
-<img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/04.png" width="120">
-
-```
-ProUni e FIES usam a nota do ENEM, mas um você não paga e o outro sim.
-
-ProUni é bolsa de estudo, integral ou parcial, em faculdade particular. Não se paga depois. A renda por pessoa da família vai até 1,5 salário mínimo para a bolsa integral e até 3 para a parcial.
-FIES é financiamento: a mensalidade é paga depois de formado. A renda por pessoa vai até 3 salários mínimos.
-Os dois pedem média de 450 pontos no ENEM e redação acima de zero.
-
-As regras mudam a cada edital: confira sempre no site oficial, acessounico.mec.gov.br.
-
-Você já pensou em tentar ProUni ou FIES? Comente qual.
-
-No Calourando você busca faculdades com alunos do ProUni e do FIES: calourando.com.br (o link também está na bio).
-
-#prouni #fies #enem #enem2027 #faculdade
-```
-
-## dom 27/12 12:00 · Instagram · IG5 3 perguntas para fechar 2026
+## qua 30/12 12:00 · Instagram · IG5 3 perguntas para fechar 2026
 
 **Status:** rascunho (Buffer `6b160fca1a952c2c383b39ae`)
 
@@ -142,7 +80,89 @@ O plano de estudos do Calourando organiza a sua semana: calourando.com.br (o lin
 #enem2027 #metas2027 #estudos #vestibular
 ```
 
-## dom 27/12 19:00 · Facebook · F12 ProUni ou FIES
+## qui 31/12 12:00 · Instagram · IG1 Ache o erro: porcentagem
+
+**Status:** rascunho (Buffer `6b160f9bc54b0ff2c971e34e`)
+
+<img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/04.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-1-ache-o-erro/05.png" width="120">
+
+```
+Esta conta parece certa. Não está. Você acha o erro?
+
+Uma camiseta custava R$ 80. Subiu 25% e depois teve 25% de desconto. A conta do aluno tem 4 linhas, e uma delas está errada.
+
+Arraste até o slide 3, comente o número da linha e só depois veja a resposta.
+
+Qual linha tem o erro? Comente 1, 2, 3 ou 4.
+
+Treine porcentagem com questões oficiais em calourando.com.br (o link também está na bio).
+
+#enem #enem2027 #matematicaenem #porcentagem #vestibular
+```
+
+## sex 01/01 12:00 · Instagram · IG7 Complete a frase: 2027
+
+**Status:** rascunho (Buffer `6b160fcc33eb5c4cdc5e91fa`)
+
+<img src="../../semanas/2026-12-23_semana-04/instagram/dia-7-complete-a-frase/01.png" width="120">
+
+```
+Em 2027, eu vou... Complete a frase.
+
+Pode ser passar em Medicina, tirar 900 na redação, estudar 30 minutos por dia ou só não desistir em março. Meta escrita fica mais fácil de lembrar.
+
+Daqui a um ano a gente volta neste post para conferir.
+
+Como você completa a frase? Comente.
+
+Comece o ano com o Calourando: calourando.com.br (o link também está na bio).
+
+#enem2027 #metas2027 #anonovo #vestibular #estudos
+```
+
+## sáb 02/01 12:00 · Instagram · IG2 Glossário do ENEM
+
+**Status:** rascunho (Buffer `6b160f9d33eb5c4cdc5e6d77`)
+
+<img src="../../semanas/2026-12-23_semana-04/instagram/dia-2-glossario-enem/01.png" width="120">
+
+```
+Inep, TRI, Sisu, ProUni, FIES. Você sabe o que cada um faz?
+
+Inep é o instituto do MEC que faz a prova. TRI é o cálculo da nota, que olha a coerência dos acertos. Sisu distribui as vagas das universidades públicas. ProUni dá bolsas em faculdades particulares, e o FIES financia a mensalidade. Treineiro é quem faz o ENEM só para treinar.
+
+Salve para consultar quando alguém falar uma dessas siglas.
+
+Qual palavra do mundo do ENEM você nunca entendeu? Comente.
+
+Estude para o ENEM com questões oficiais em calourando.com.br (o link também está na bio).
+
+#enem #enem2027 #sisu #prouni #vestibular
+```
+
+## dom 03/01 12:00 · Instagram · IG4 ProUni ou FIES?
+
+**Status:** rascunho (Buffer `6b160fca214dac020929a9bf`)
+
+<img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/01.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/02.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/03.png" width="120"> <img src="../../semanas/2026-12-23_semana-04/instagram/dia-4-prouni-ou-fies/04.png" width="120">
+
+```
+ProUni e FIES usam a nota do ENEM, mas um você não paga e o outro sim.
+
+ProUni é bolsa de estudo, integral ou parcial, em faculdade particular. Não se paga depois. A renda por pessoa da família vai até 1,5 salário mínimo para a bolsa integral e até 3 para a parcial.
+FIES é financiamento: a mensalidade é paga depois de formado. A renda por pessoa vai até 3 salários mínimos.
+Os dois pedem média de 450 pontos no ENEM e redação acima de zero.
+
+As regras mudam a cada edital: confira sempre no site oficial, acessounico.mec.gov.br.
+
+Você já pensou em tentar ProUni ou FIES? Comente qual.
+
+No Calourando você busca faculdades com alunos do ProUni e do FIES: calourando.com.br (o link também está na bio).
+
+#prouni #fies #enem #enem2027 #faculdade
+```
+
+## dom 03/01 19:00 · Facebook · F12 ProUni ou FIES
 
 **Status:** rascunho (Buffer `6b160fcbc706e62d561dcc13`)
 
@@ -164,7 +184,7 @@ A família já conversou sobre faculdade pública ou particular?
 https://calourando.com.br
 ```
 
-## seg 28/12 12:00 · Instagram · IG6 Pesos no Sisu
+## seg 04/01 12:00 · Instagram · IG6 Pesos no Sisu
 
 **Status:** rascunho (Buffer `6b160fcbe32eb2caf201db28`)
 
@@ -185,24 +205,4 @@ Você já conferiu os pesos do curso que quer? Comente sim ou não.
 A calculadora do Sisu do Calourando usa os pesos de cada curso: calourando.com.br (o link também está na bio).
 
 #sisu #enem #enem2027 #notadecorte #vestibular
-```
-
-## ter 29/12 12:00 · Instagram · IG7 Complete a frase: 2027
-
-**Status:** rascunho (Buffer `6b160fcc33eb5c4cdc5e91fa`)
-
-<img src="../../semanas/2026-12-23_semana-04/instagram/dia-7-complete-a-frase/01.png" width="120">
-
-```
-Em 2027, eu vou... Complete a frase.
-
-Pode ser passar em Medicina, tirar 900 na redação, estudar 30 minutos por dia ou só não desistir em março. Meta escrita fica mais fácil de lembrar.
-
-Daqui a um ano a gente volta neste post para conferir.
-
-Como você completa a frase? Comente.
-
-Comece o ano com o Calourando: calourando.com.br (o link também está na bio).
-
-#enem2027 #metas2027 #anonovo #vestibular #estudos
 ```
